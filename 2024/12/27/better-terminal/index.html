@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>更好的终端模组 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="更好的终端模组 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2024/12/27/better-terminal/index.html" />
+  
+  <meta property="og:image" content="/images/terminal.webp" />
+  
+  <meta property="og:article:published_time" content="2024-12-27T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">713</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 2 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2024-12-27</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E7%B3%BB%E7%BB%9F/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 系统</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/MacOS/">#MacOS</a>
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/Terminal/">#Terminal</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/系统/">系统</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>December</span>
+                    <span>27,</span>
+                    <span>2024</span>
+                    
+                </div>
+                
+
+                <h1 class="title">更好的终端模组</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <p>改善 MacOS Terminal 的外观以及实用性，主要贴出来一些
+<em>References</em>，以后还需要再配置一遍，这次配置得好乱，花了两三天，也不知道写得全不全</p>
+<span id="more"></span>
+<h2 id="用-wezterm-代替-terminal">用 Wezterm 代替 Terminal</h2>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">brew install wezterm</span><br></pre></td></tr></table></figure>
+<p>在 <code>~/.config/wezterm/wezterm.lua</code> 里配置</p>
+<p>配置文档：<a target="_blank" rel="noopener" href="https://wezfurlong.org/wezterm/config/files.html">LINK</a></p>
+<p>B站上搬运的教程：<a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1miWMe9Esq/?spm_id_from=333.337.search-card.all.click&amp;vd_source=4f5fdb95c437ce1caa54cd65376ba63a">LINK</a></p>
+<p>暂时配成这样，不太愿意加图：</p>
+<figure class="highlight lua"><table><tr><td class="code"><pre><span class="line"><span class="keyword">local</span> wezterm = <span class="built_in">require</span>(<span class="string">"wezterm"</span>)</span><br><span class="line"></span><br><span class="line"><span class="built_in">config</span> = wezterm.config_builder()</span><br><span class="line"></span><br><span class="line"><span class="built_in">config</span> = {</span><br><span class="line">	automatically_reload_config = <span class="literal">true</span>,</span><br><span class="line">	enable_tab_bar = <span class="literal">false</span>,</span><br><span class="line">	window_close_confirmation = <span class="string">"NeverPrompt"</span>,</span><br><span class="line">	window_decorations = <span class="string">"RESIZE"</span>,</span><br><span class="line">	default_cursor_style = <span class="string">"BlinkingBar"</span>,</span><br><span class="line">	color_scheme = <span class="string">"Nord (Gogh)"</span>,</span><br><span class="line">	font = wezterm.font(<span class="string">"Fira Code"</span>, { weight = <span class="string">"Bold"</span> }),</span><br><span class="line">	font_size = <span class="number">15</span>,</span><br><span class="line">	background = {</span><br><span class="line">		{</span><br><span class="line">			source = {</span><br><span class="line">				Color = <span class="string">"#282c35"</span>,</span><br><span class="line">			},</span><br><span class="line">			width = <span class="string">"100%"</span>,</span><br><span class="line">			height = <span class="string">"100%"</span>,</span><br><span class="line">			opacity = <span class="number">0.85</span>,</span><br><span class="line">		},</span><br><span class="line">	},</span><br><span class="line">	window_padding = {</span><br><span class="line">		left = <span class="number">30</span>,</span><br><span class="line">		right = <span class="number">30</span>,</span><br><span class="line">		top = <span class="number">30</span>,</span><br><span class="line">		bottom = <span class="number">30</span>,</span><br><span class="line">	},</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="keyword">return</span> <span class="built_in">config</span></span><br></pre></td></tr></table></figure>
+<figure>
+<img src="https://p.ipic.vip/p8kkmx.png" alt="image-20241227194724776">
+<figcaption aria-hidden="true">image-20241227194724776</figcaption>
+</figure>
+<p>等寒假有时间了设计一下</p>
+<p>添加了代码高亮和代码补全的插件，b站视频有讲，需要在
+<code>.zshrc</code> 里配置：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh</span><br><span class="line"></span><br><span class="line">(( ${+ZSH_HIGHLIGHT_STYLES} )) || typeset -A ZSH_HIGHLIGHT_STYLES</span><br><span class="line">ZSH_HIGHLIGHT_STYLES[path]=none</span><br><span class="line">ZSH_HIGHLIGHT_STYLES[path_prefix]=none</span><br><span class="line"></span><br><span class="line">source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh</span><br></pre></td></tr></table></figure>
+<p>wezterm 的上下分屏：<code>Ctrl + Option + %</code></p>
+<p>wezterm 的左右分屏：<code>Ctrl + Option + "</code></p>
+<p>光标切屏：<code>Ctrl + Shift + 方向键</code></p>
+<p>一般就使用 tmux 的分屏比较好，上面的难记</p>
+<h2 id="用-neovim-搭建-pde">用 Neovim 搭建 PDE</h2>
+<p>费老劲学 <code>vim</code>，还得练</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">brew install nvim</span><br></pre></td></tr></table></figure>
+<p>有图形化界面，还不错，外观还需要配置</p>
+<p>参考：<a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1vcWXe4Evf?spm_id_from=333.788.videopod.sections&amp;vd_source=4f5fdb95c437ce1caa54cd65376ba63a">LINK</a></p>
+<p>上下分屏：<code>split</code></p>
+<p>左右分屏：<code>vs</code></p>
+<p>光标切屏：<code>Ctrl + h j k l</code></p>
+<p>我把 Lazyvim 的背景设成透明了</p>
+<h2 id="添加插件">添加插件</h2>
+<p>参考：<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=mmqDYw9C30I">LINK</a></p>
+<h3 id="thefuck">thefuck</h3>
+<p>一个可以帮你修改打错的命令的插件，一旦你打错了一个命令，你就可以接着一句
+<code>fuck</code>，它就会自己帮你改对</p>
+<p>在 <code>.zshrc</code> 中配置（alias可以改别名）：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">eval $(thefuck --alias)</span><br><span class="line">eval $(thefuck --alias fk)</span><br></pre></td></tr></table></figure>
+<h3 id="eza">eza</h3>
+<p>更好的 <code>ls</code>，在 <code>.zshrc</code> 文件中配置（用
+<code>eza</code> 替换 <code>ls</code>）：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"</span><br></pre></td></tr></table></figure>
+<h3 id="tldr">tldr</h3>
+<p>告诉你这个关键字有一些什么有趣有用的用法</p>
+<h3 id="zoxide">zoxide</h3>
+<p>更好的 <code>cd</code>，在 <code>.zshrc</code> 文件中配置：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">eval "$(zoxide init zsh)"</span><br></pre></td></tr></table></figure>
+<p>会记住你进过的文件夹，再进就不用一个一个 <code>cd</code>
+了，如果有多个满足条件，空格 + Tab 选文件夹</p>
+<h3 id="powerlevel10k">powerlevel10k</h3>
+<p>一个终端主题，蛮好看</p>
+<h2 id="用-tmux-管理多个-terminal">用 tmux 管理多个 Terminal</h2>
+<p>参考：<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=U-omALWIBos">LINK</a></p>
+<p>配置文件（<code>~/.tmux.conf</code>）：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">set -g default-terminal "tmux-256color"</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">set -g prefix C-a</span><br><span class="line">unbind C-b</span><br><span class="line">bind-key C-a send-prefix</span><br><span class="line"></span><br><span class="line">unbind %</span><br><span class="line">bind | split-window -h</span><br><span class="line"></span><br><span class="line">unbind '"'</span><br><span class="line">bind - split-window -v</span><br><span class="line"></span><br><span class="line">unbind r</span><br><span class="line">bind r source-file ~/.tmux.conf</span><br><span class="line"></span><br><span class="line">bind -r j resize-pane -D 5</span><br><span class="line">bind -r k resize-pane -U 5</span><br><span class="line">bind -r l resize-pane -R 5</span><br><span class="line">bind -r h resize-pane -L 5</span><br><span class="line"></span><br><span class="line">bind -r m resize-pane -Z</span><br><span class="line"></span><br><span class="line">set -g mouse on</span><br><span class="line"></span><br><span class="line">set-window-option -g mode-keys vi</span><br><span class="line"></span><br><span class="line">bind-key -T copy-mode-vi 'v' send -X begin-selection</span><br><span class="line">bind-key -T copy-mode-vi 'y' send -X copy-selection</span><br><span class="line"></span><br><span class="line">unbind -T copy-mode-vi MouseDragEnd1Pane</span><br><span class="line"></span><br><span class="line"># tpm plugin</span><br><span class="line">set -g @plugin 'tmux-plugins/tpm'</span><br><span class="line"></span><br><span class="line"># list of tmux plugins</span><br><span class="line">set -g @plugin 'christoomey/vim-tmux-navigator'</span><br><span class="line">set -g @plugin 'jimeh/tmux-themepack'</span><br><span class="line">set -g @plugin 'tmux-plugins/tmux-resurrect'</span><br><span class="line">set -g @plugin 'tmux-plugins/tmux-continuum'</span><br><span class="line"></span><br><span class="line">set -g @themepack 'powerline/default/cyan'</span><br><span class="line"></span><br><span class="line">set -g @resurrect-capture-pane-contents 'on'</span><br><span class="line">set -g @continuum-restore 'on'</span><br><span class="line"></span><br><span class="line">set -g @vim_navigator_mapping_left "C-Left C-h"  # use C-h and C-Left</span><br><span class="line">set -g @vim_navigator_mapping_right "C-Right C-l"</span><br><span class="line">set -g @vim_navigator_mapping_up "C-k"</span><br><span class="line">set -g @vim_navigator_mapping_down "C-j"</span><br><span class="line">set -g @vim_navigator_mapping_prev ""  # removes the C-\ binding</span><br><span class="line"></span><br><span class="line">set -g @vim_navigator_prefix_mapping_clear_screen ""</span><br><span class="line"></span><br><span class="line">set -g xterm-keys on</span><br><span class="line"></span><br><span class="line">run '~/.tmux/plugins/tpm/tpm'</span><br></pre></td></tr></table></figure>
+<p>快捷键：</p>
+<ul>
+<li>魔法前摇：<code>Ctrl + a</code></li>
+<li>上下分屏：<code>-</code></li>
+<li>左右分屏：<code>|</code></li>
+<li>光标切屏：<code>Ctrl + h j k l</code></li>
+<li>配置更新：<code>r</code></li>
+<li>改变分屏大小：<code>h j k l</code></li>
+<li>分屏窗口最大化/最小化：<code>m</code></li>
+<li>vi 风格移动光标和页面</li>
+<li>安装插件：<code>I</code></li>
+<li>新建窗口：<code>c</code></li>
+<li>切换窗口：窗口代号</li>
+<li>窗口重命名：<code>,</code></li>
+<li>切换到相邻窗口：<code>p n</code></li>
+<li>切换到相邻终端：<code>( )</code><br>
+</li>
+<li>窗口及终端信息：<code>w</code></li>
+<li>退出复制模式：<code>Ctrl + C</code></li>
+</ul>
+<h2 id="neovim-配置-c-编译环境">Neovim 配置 C++ 编译环境</h2>
+<p>一些理论：<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/643033884">LINK</a></p>
+<p>要装插件还是得先学习 <code>lazyvim</code> 的结构：<a target="_blank" rel="noopener" href="https://lazyvim-ambitious-devs.phillips.codes/">LINK</a></p>
+<ul>
+<li><code>LSP</code>、代码补全、代码高亮和结构解析、编译器</li>
+</ul>
+<p>之前用 <code>VScode</code> 装过，不用再次装</p>
+<ul>
+<li>代码片段用 <code>luasnip</code></li>
+</ul>
+<p>参考：<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Vr7A90_tSns&amp;list=PL0EgBggsoPCnZ3a6c0pZuQRMgS_Z8-Fnr">LINK</a></p>
+<p>我用 <code>&lt;c-u&gt;</code> 替换了 <code>&lt;c-i&gt;</code>
+因为其哈希值与 <code>&lt;Tab&gt;</code> 相同，缩进就用不了了</p>
+<ul>
+<li>代码格式化用 <code>clang-format</code></li>
+</ul>
+<p>在 <code>init.lua</code> 中配置：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">vim.opt.tabstop = 4 -- 实际 Tab 字符宽度</span><br><span class="line">vim.opt.shiftwidth = 4 -- 缩进宽度</span><br><span class="line">vim.opt.expandtab = true -- 用空格代替 Tab</span><br></pre></td></tr></table></figure>
+<ul>
+<li>调试用 <code>dap</code></li>
+</ul>
+<p>参考：<a target="_blank" rel="noopener" href="https://github.com/mfussenegger/nvim-dap?tab=readme-ov-file">LINK</a></p>
+<ul>
+<li>另外设置了快捷键 <code>&lt;leader&gt;r</code> 普通编译以及
+<code>&lt;leader&gt;R</code> 调试编译</li>
+<li>添加了 <code>vim-tmux-navigator</code> 插件，让窗口切换可以横跨 tmux
+和 nvim</li>
+<li>切换了 <code>catppuccin</code> 主题</li>
+<li>待添加：git 相关插件以及 <a target="_blank" rel="noopener" href="https://github.com/Kurama622/llm.nvim/tree/main">AI 支持</a></li>
+</ul>
+<figure>
+<img src="https://p.ipic.vip/dnqvex.png" alt="image-20241229125239973">
+<figcaption aria-hidden="true">image-20241229125239973</figcaption>
+</figure>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/MacOS/" class="tag">#MacOS</a><a href="/tags/Terminal/" class="tag">#Terminal</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2025/01/12/shell-learning/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">两种项目编译方式及其延伸</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2024/12/09/CMU15445-learning-note-hwk/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">CMU15445作业</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>

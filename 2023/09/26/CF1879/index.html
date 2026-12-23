@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>CF1879 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="CF1879 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2023/09/26/CF1879/index.html" />
+  
+  <meta property="og:image" content="/images/cf.webp" />
+  
+  <meta property="og:article:published_time" content="2023-09-26T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">680</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 2 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2023-09-26</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E7%AE%97%E6%B3%95/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 算法</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/CodeForces/">#CodeForces</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/算法/">算法</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>September</span>
+                    <span>26,</span>
+                    <span>2023</span>
+                    
+                </div>
+                
+
+                <h1 class="title">CF1879</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <p>写在前面：<span class="math inline">3/6</span> 的 <span class="math inline"><em>d</em><em>i</em><em>v</em>2</span></p>
+<span id="more"></span>
+<h2 id="a">A</h2>
+<p>签到题，注意读题，特判后直接输出答案</p>
+<h2 id="b">B</h2>
+<p>符合条件的摆法，一定满足每行都有或者每列都有</p>
+<p>所以按行取一次最小值再按列取一次最小值，输出两次的最小值</p>
+<h2 id="c">C</h2>
+<p>小小计数题</p>
+<p>预处理出 <span class="math inline"><em>C</em><sub><em>i</em></sub><sup><em>i</em> − 1</sup></span>
+以及 <span class="math inline"><em>i</em>!</span></p>
+<p>如果有连续的一串 <span class="math inline">0</span> 或 <span class="math inline">1</span>，在 <span class="math inline"><em>l</em><em>e</em><em>n</em></span> 个里面取 <span class="math inline"><em>l</em><em>e</em><em>n</em> − 1</span>
+个，最后再乘上操作数的阶乘</p>
+<h2 id="d">D</h2>
+<p>求全部区间的区间长度 <span class="math inline">×</span>
+元素异或和</p>
+<p>先考虑 <span class="math inline">0 ≤ <em>a</em><sub><em>i</em></sub> ≤ 1</span>
+时的做法</p>
+<p>求出来异或前缀和，对于一个选定的区间右端点，如果该点异或前缀和为
+<span class="math inline">0</span>，那么左端点的异或前缀和只能是 <span class="math inline">1</span>，该区间才对答案有贡献，另外一种情况也一样，于是我们扫一遍序列，分别记录
+<span class="math inline">0</span> 和 <span class="math inline">1</span>
+的个数以及到右端点的距离之和，有点小技巧，每次扫到 <span class="math inline">0</span> 时就加上 <span class="math inline">1</span>
+对应的距离和，每次扫到 <span class="math inline">1</span> 时就加上 <span class="math inline">0</span> 对应的距离和，细节处理一下就好</p>
+<p>然后 <span class="math inline"><em>a</em><sub><em>i</em></sub> &lt; 2 × 10<sup>5</sup></span>
+就按位拆开分别处理即可</p>
+<h2 id="e">E</h2>
+<p>交互题，想假了</p>
+<p>一开始的做法：</p>
+<p>对于一个点，其连儿子的边都是一种颜色，连父亲的边是另一种颜色，当一个点有大于
+<span class="math inline">1</span>
+个儿子时，可以通过数量判断父亲，一棵树都是这样的节点的话，就只需要两种颜色，当一个点只有一个儿子时，就是需要引入另一种颜色，所以我们只需要统计儿子个数之为
+<span class="math inline">1</span>
+的点形成的链的最大长度即可，最小颜色就是 <span class="math inline"><em>m</em><em>a</em><em>x</em>(2, <em>m</em><em>a</em><em>x</em><em>l</em><em>e</em><em>n</em> + 1)</span></p>
+<p>实际上，想复杂了</p>
+<p>颜色最多 <span class="math inline">3</span> 种</p>
+<p>对于多个儿子的节点直接找 <span class="math inline">1</span>，对于一个儿子的点，相邻边存在的颜色也最多只有
+<span class="math inline">2</span> 种，颜色对 <span class="math inline">3</span> 取模后就完全可以确定边的优先级</p>
+<p>还有一个点就是 <span class="math inline">1</span>
+连儿子的边的颜色可以不相同</p>
+<p>贴个代码</p>
+<figure class="highlight c++"><table><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;iostream&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cstdio&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cstring&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cmath&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;algorithm&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;map&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;set&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;queue&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stack&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cstdlib&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;ctime&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;bitset&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;vector&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;climits&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;iomanip&gt;</span></span></span><br><span class="line"><span class="keyword">using</span> <span class="keyword">namespace</span> std;</span><br><span class="line"><span class="meta">#<span class="keyword">define</span> N <span class="number">100010</span></span></span><br><span class="line"><span class="function"><span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</span></span><br><span class="line"><span class="function"><span class="keyword">inline</span> <span class="type">void</span> <span class="title">read</span><span class="params">(T &amp;x)</span></span>{</span><br><span class="line">    x=<span class="number">0</span>;<span class="type">bool</span> flg=<span class="number">0</span>;<span class="type">char</span> c=<span class="built_in">getchar</span>();</span><br><span class="line">    <span class="keyword">for</span>(;!<span class="built_in">isdigit</span>(c);c=<span class="built_in">getchar</span>()) <span class="keyword">if</span>(c==<span class="string">'-'</span>) flg=<span class="number">1</span>;</span><br><span class="line">    <span class="keyword">for</span>(;<span class="built_in">isdigit</span>(c);c=<span class="built_in">getchar</span>()) x=x*<span class="number">10</span>+(c^<span class="number">48</span>);</span><br><span class="line">    <span class="keyword">if</span>(flg) x=-x;</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="type">int</span> n,p[N];</span><br><span class="line">vector&lt;<span class="type">int</span>&gt; e[<span class="number">110</span>];</span><br><span class="line"><span class="type">int</span> cl[N],mx[<span class="number">110</span>],dmx=<span class="number">0</span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">dfs1</span><span class="params">(<span class="type">int</span> x,<span class="type">int</span> c)</span></span>{</span><br><span class="line">    cl[x]=c;dmx=<span class="built_in">max</span>(dmx,c);</span><br><span class="line">    <span class="keyword">for</span>(<span class="keyword">auto</span> i:e[x]){</span><br><span class="line">        <span class="keyword">if</span>(e[x].<span class="built_in">size</span>()==<span class="number">1</span>) <span class="built_in">dfs1</span>(i,c%<span class="number">3</span><span class="number">+1</span>);</span><br><span class="line">        <span class="keyword">else</span>{</span><br><span class="line">            <span class="keyword">if</span>(c!=<span class="number">1</span>) <span class="built_in">dfs1</span>(i,<span class="number">1</span>);</span><br><span class="line">            <span class="keyword">else</span> <span class="built_in">dfs1</span>(i,<span class="number">2</span>);</span><br><span class="line">        }</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span></span>{</span><br><span class="line"></span><br><span class="line">    <span class="built_in">read</span>(n);</span><br><span class="line">    <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">2</span>;i&lt;=n;i++) <span class="built_in">read</span>(p[i]),e[p[i]].<span class="built_in">push_back</span>(i);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">0</span>;i&lt;e[<span class="number">1</span>].<span class="built_in">size</span>();i++){</span><br><span class="line">        dmx=<span class="number">1</span>;</span><br><span class="line">        <span class="built_in">dfs1</span>(e[<span class="number">1</span>][i],<span class="number">1</span>);</span><br><span class="line">        <span class="keyword">if</span>(dmx==<span class="number">1</span>){mx[i]=<span class="number">1</span>;<span class="keyword">continue</span>;}</span><br><span class="line">        <span class="keyword">else</span> <span class="keyword">if</span>(dmx==<span class="number">2</span>){mx[i]=<span class="number">2</span>;<span class="keyword">continue</span>;}</span><br><span class="line">        <span class="keyword">else</span>{</span><br><span class="line">            dmx=<span class="number">2</span>;</span><br><span class="line">            <span class="built_in">dfs1</span>(e[<span class="number">1</span>][i],<span class="number">2</span>);</span><br><span class="line">            <span class="keyword">if</span>(dmx==<span class="number">2</span>) mx[i]=<span class="number">2</span>;</span><br><span class="line">            <span class="keyword">else</span> mx[i]=<span class="number">3</span>;</span><br><span class="line">        }</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">0</span>;i&lt;e[<span class="number">1</span>].<span class="built_in">size</span>();i++) dmx=<span class="built_in">max</span>(dmx,mx[i]);</span><br><span class="line"></span><br><span class="line">    cout&lt;&lt;dmx&lt;&lt;endl;</span><br><span class="line">    <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">2</span>;i&lt;=n;i++) cout&lt;&lt;cl[i]&lt;&lt;<span class="string">" "</span>;</span><br><span class="line">    cout&lt;&lt;endl;</span><br><span class="line"></span><br><span class="line">    <span class="type">int</span> op;</span><br><span class="line">    <span class="built_in">read</span>(op);</span><br><span class="line">    <span class="keyword">while</span>(op==<span class="number">0</span>){</span><br><span class="line">        <span class="type">int</span> tmp=<span class="number">0</span>;</span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>,o=<span class="number">1</span>;i&lt;=dmx;i++,o*=<span class="number">2</span>){</span><br><span class="line">            <span class="type">int</span> a;</span><br><span class="line">            <span class="built_in">read</span>(a);</span><br><span class="line">            <span class="keyword">if</span>(a==<span class="number">1</span>) tmp+=o;</span><br><span class="line">        }</span><br><span class="line">        <span class="keyword">if</span>(tmp==<span class="number">1</span>||tmp==<span class="number">3</span>) cout&lt;&lt;<span class="number">1</span>&lt;&lt;endl;</span><br><span class="line">        <span class="keyword">else</span> <span class="keyword">if</span>(tmp==<span class="number">2</span>||tmp==<span class="number">6</span>) cout&lt;&lt;<span class="number">2</span>&lt;&lt;endl;</span><br><span class="line">        <span class="keyword">else</span> cout&lt;&lt;<span class="number">3</span>&lt;&lt;endl;</span><br><span class="line">        <span class="built_in">read</span>(op);</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">}</span><br></pre></td></tr></table></figure>
+<h2 id="f">F</h2>
+<p>问题转换：对于 <span class="math inline"><em>x</em></span> 从 <span class="math inline">1</span> 枚举到 <span class="math inline"><em>m</em><em>a</em><em>x</em>(<em>a</em>)</span>，求出
+<span class="math inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="2.043ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 903 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="h_i\times \lceil \frac{a_i}{x} \rceil"><g data-mml-node="msub" data-latex="h_i"><g data-mml-node="mi" data-latex="h"><path data-c="210E" d="M512 138C489 59 457 19 415 19C402 19 395 28 395 47C395 62 401 85 413 116C453 223 473 296 473 335C473 406 427 445 356 445C303 445 257 423 218 380L291 679C289 688 287 694 274 694C241 694 168 685 155 684C140 682 132 675 132 660C132 650 141 645 159 645C180 645 203 646 205 632L59 43C56 32 55 25 55 21C55 0 66-11 87-11C107-11 121-1 128 18L168 182C180 231 189 268 196 293C199 300 207 314 220 334C256 388 300 415 353 415C386 415 402 393 402 350C402 309 382 236 342 130C333 107 329 89 329 74C329 26 365-11 413-11C457-11 492 14 517 65C536 105 546 132 546 145C546 154 541 159 530 159C527 159 512 150 512 138Z"></path></g><g data-mml-node="mi" transform="translate(609,-150) scale(0.707)" data-latex="i"><path data-c="1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"></path></g></g></g></g></svg><mjx-break size="3"> </mjx-break><svg style="vertical-align: -0.798ex;" xmlns="http://www.w3.org/2000/svg" width="6.637ex" height="2.527ex" role="img" focusable="false" viewBox="0 -764.1 2933.5 1116.9"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="h_i\times \lceil \frac{a_i}{x} \rceil"><g data-mml-node="mo" data-latex="\times"><path data-c="D7" d="M630 32C630 39 628 44 623 49L422 250L623 451C628 456 630 461 630 468C630 481 620 491 607 491C600 491 595 489 590 484L389 283L188 484C183 489 178 491 171 491C158 491 148 481 148 468C148 461 150 456 155 451L356 250L155 49C150 44 148 39 148 32C148 19 158 9 171 9C178 9 183 11 188 16L389 217L590 16C595 11 600 9 607 9C620 9 630 19 630 32Z"></path></g><g data-mml-node="mo" data-latex="\lceil" transform="translate(1000.2,0)"><path data-c="2308" d="M393 750L174 750L174-226C174-242 182-250 197-250C212-250 220-242 220-226L220 702L393 702C408 702 416 710 416 726C416 739 405 750 393 750Z"></path></g><g data-mml-node="mfrac" data-latex="\frac{a_i}{x}" transform="translate(1444.2,0)"><g data-mml-node="msub" transform="translate(220,451.6) scale(0.707)" data-latex="a_i"><g data-mml-node="mi" data-latex="a"><path data-c="1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"></path></g><g data-mml-node="mi" transform="translate(562,-150) scale(0.707)" data-latex="i"><path data-c="1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"></path></g></g><g data-mml-node="mi" transform="translate(320.4,-345) scale(0.707)" data-latex="x"><path data-c="1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"></path></g><rect width="805.2" height="60" x="120" y="220"></rect></g><g data-mml-node="mo" data-latex="\rceil" transform="translate(2489.5,0)"><path data-c="2309" d="M247-250C262-250 270-242 270-226L270 750L51 750C36 750 28 742 28 726C28 710 36 702 51 702L224 702L224-226C224-242 232-250 247-250Z"></path></g></g></g></svg></mjx-container></span>
+第一大的下标和值以及第二大的值</p>
+<p>数论分块+ST表</p>
+<p>调死我了</p>
+<p>对于每个 <span class="math inline"><em>x</em></span>，按 <span class="math inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.798ex;" xmlns="http://www.w3.org/2000/svg" width="4.374ex" height="2.527ex" role="img" focusable="false" viewBox="0 -764.1 1933.2 1116.9"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\lceil \frac{a_i}{x} \rceil"><g data-mml-node="mo" data-latex="\lceil"><path data-c="2308" d="M393 750L174 750L174-226C174-242 182-250 197-250C212-250 220-242 220-226L220 702L393 702C408 702 416 710 416 726C416 739 405 750 393 750Z"></path></g><g data-mml-node="mfrac" data-latex="\frac{a_i}{x}" transform="translate(444,0)"><g data-mml-node="msub" transform="translate(220,451.6) scale(0.707)" data-latex="a_i"><g data-mml-node="mi" data-latex="a"><path data-c="1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"></path></g><g data-mml-node="mi" transform="translate(562,-150) scale(0.707)" data-latex="i"><path data-c="1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"></path></g></g><g data-mml-node="mi" transform="translate(320.4,-345) scale(0.707)" data-latex="x"><path data-c="1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"></path></g><rect width="805.2" height="60" x="120" y="220"></rect></g><g data-mml-node="mo" data-latex="\rceil" transform="translate(1489.2,0)"><path data-c="2309" d="M247-250C262-250 270-242 270-226L270 750L51 750C36 750 28 742 28 726C28 710 36 702 51 702L224 702L224-226C224-242 232-250 247-250Z"></path></g></g></g></svg></mjx-container></span>
+分块，由调和级数，遍历的复杂度也不会超过 <span class="math inline"><em>O</em>(<em>a</em>log <em>a</em>)</span>，于是只需对
+<span class="math inline"><em>h</em><sub><em>i</em></sub></span>
+处理</p>
+<p><span class="math inline"><em>O</em>(1)</span>
+查询第一大的下标和值以及第二大的值，<span class="math inline"><em>S</em><em>T</em></span>
+表改改就行了，但是💩山代码</p>
+<p>贴个代码</p>
+<figure class="highlight c++"><table><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;iostream&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cstdio&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cstring&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cmath&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;algorithm&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;map&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;set&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;queue&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stack&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;cstdlib&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;ctime&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;bitset&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;vector&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;climits&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;iomanip&gt;</span></span></span><br><span class="line"><span class="keyword">using</span> <span class="keyword">namespace</span> std;</span><br><span class="line"><span class="meta">#<span class="keyword">define</span> N <span class="number">400010</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> ll long long</span></span><br><span class="line"><span class="function"><span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</span></span><br><span class="line"><span class="function"><span class="keyword">inline</span> <span class="type">void</span> <span class="title">read</span><span class="params">(T &amp;x)</span></span>{</span><br><span class="line">    x=<span class="number">0</span>;<span class="type">bool</span> flg=<span class="number">0</span>;<span class="type">char</span> c=<span class="built_in">getchar</span>();</span><br><span class="line">    <span class="keyword">for</span>(;!<span class="built_in">isdigit</span>(c);c=<span class="built_in">getchar</span>()) <span class="keyword">if</span>(c==<span class="string">'-'</span>) flg=<span class="number">1</span>;</span><br><span class="line">    <span class="keyword">for</span>(;<span class="built_in">isdigit</span>(c);c=<span class="built_in">getchar</span>()) x=x*<span class="number">10</span>+(c^<span class="number">48</span>);</span><br><span class="line">    <span class="keyword">if</span>(flg) x=-x;</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="type">int</span> t;</span><br><span class="line"><span class="type">int</span> mx=<span class="number">0</span>;</span><br><span class="line">ll ans[N];</span><br><span class="line"><span class="type">int</span> n,f1[<span class="number">30</span>][N],f2[<span class="number">30</span>][N],g[<span class="number">30</span>][N],lg[N]={<span class="number">-1</span>};</span><br><span class="line"><span class="type">int</span> a[N];</span><br><span class="line"></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">inp</span>{</span><br><span class="line">    <span class="type">int</span> h,a;</span><br><span class="line">    <span class="type">int</span> num;</span><br><span class="line">}p[N];</span><br><span class="line"></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">node</span>{</span><br><span class="line">    ll idx,k1,k2;</span><br><span class="line">};</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">bool</span> <span class="title">cmp</span><span class="params">(inp a,inp b)</span></span>{</span><br><span class="line">    <span class="keyword">return</span> a.a&lt;b.a;</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">init</span><span class="params">()</span></span>{</span><br><span class="line">    <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=n;i++) f1[<span class="number">0</span>][i]=p[i].h,f2[<span class="number">0</span>][i]=<span class="number">0</span>,lg[i]=lg[i/<span class="number">2</span>]<span class="number">+1</span>,g[<span class="number">0</span>][i]=p[i].num;</span><br><span class="line">    <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=lg[n];i++){</span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> j=<span class="number">1</span>;j+(<span class="number">1</span>&lt;&lt;i)<span class="number">-1</span>&lt;=n;j++){</span><br><span class="line">            <span class="keyword">if</span>(f1[i<span class="number">-1</span>][j]&lt;f1[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))]){</span><br><span class="line">                f1[i][j]=f1[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))];</span><br><span class="line">                g[i][j]=g[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))];</span><br><span class="line">                f2[i][j]=<span class="built_in">max</span>(f1[i<span class="number">-1</span>][j],f2[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))]);</span><br><span class="line">            }<span class="keyword">else</span> <span class="keyword">if</span>(f1[i<span class="number">-1</span>][j]&gt;f1[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))]){</span><br><span class="line">                f1[i][j]=f1[i<span class="number">-1</span>][j];</span><br><span class="line">                g[i][j]=g[i<span class="number">-1</span>][j];</span><br><span class="line">                f2[i][j]=<span class="built_in">max</span>(f2[i<span class="number">-1</span>][j],f1[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))]);</span><br><span class="line">            }<span class="keyword">else</span>{</span><br><span class="line">                f1[i][j]=f1[i<span class="number">-1</span>][j];</span><br><span class="line">                g[i][j]=<span class="number">-1</span>;</span><br><span class="line">                f2[i][j]=<span class="built_in">max</span>(f2[i<span class="number">-1</span>][j],f2[i<span class="number">-1</span>][j+(<span class="number">1</span>&lt;&lt;(i<span class="number">-1</span>))]);</span><br><span class="line">            }</span><br><span class="line">        }</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function">node <span class="title">query</span><span class="params">(<span class="type">int</span> l,<span class="type">int</span> r)</span></span>{</span><br><span class="line">    node ans;</span><br><span class="line">    <span class="type">int</span> len=lg[r-l<span class="number">+1</span>];</span><br><span class="line">    <span class="keyword">if</span>(f1[len][l]&gt;f1[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>]){</span><br><span class="line">        ans.k1=f1[len][l];</span><br><span class="line">        ans.idx=g[len][l];</span><br><span class="line">        ans.k2=<span class="built_in">max</span>(f1[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>],f2[len][l]);</span><br><span class="line">    }<span class="keyword">else</span> <span class="keyword">if</span>(f1[len][l]&lt;f1[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>]){</span><br><span class="line">        ans.k1=f1[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>];</span><br><span class="line">        ans.idx=g[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>];</span><br><span class="line">        ans.k2=<span class="built_in">max</span>(f2[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>],f1[len][l]);</span><br><span class="line">    }<span class="keyword">else</span>{</span><br><span class="line">        ans.k1=f1[len][l];</span><br><span class="line">        ans.k2=<span class="built_in">max</span>(f2[len][l],f2[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>]);</span><br><span class="line">        <span class="keyword">if</span>(g[len][l]==g[len][r-(<span class="number">1</span>&lt;&lt;len)<span class="number">+1</span>]) ans.idx=g[len][l];</span><br><span class="line">        <span class="keyword">else</span> ans.idx=<span class="number">-1</span>;</span><br><span class="line">    }</span><br><span class="line">    <span class="keyword">return</span> ans;</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span></span>{</span><br><span class="line"></span><br><span class="line">    <span class="built_in">read</span>(t);</span><br><span class="line">    <span class="keyword">while</span>(t--){</span><br><span class="line">        <span class="built_in">read</span>(n);mx=<span class="number">0</span>;</span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=n;i++) <span class="built_in">read</span>(p[i].h),p[i].num=i,ans[i]=<span class="number">0</span>;</span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=n;i++) <span class="built_in">read</span>(p[i].a),mx=<span class="built_in">max</span>(mx,p[i].a);</span><br><span class="line"></span><br><span class="line">        <span class="built_in">sort</span>(p<span class="number">+1</span>,p<span class="number">+1</span>+n,cmp);</span><br><span class="line"></span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=n;i++) a[i]=p[i].a;</span><br><span class="line"></span><br><span class="line">        <span class="built_in">init</span>();</span><br><span class="line"></span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=mx;i++){</span><br><span class="line">            node tmp,ad;</span><br><span class="line">            ad.idx=<span class="number">0</span>,ad.k1=<span class="number">0</span>,ad.k2=<span class="number">0</span>;</span><br><span class="line">            <span class="comment">// cout&lt;&lt;i&lt;&lt;" "&lt;&lt;ceil((1.0*mx)/(1.0*i))&lt;&lt;endl;</span></span><br><span class="line">            <span class="keyword">for</span>(<span class="type">int</span> c=<span class="number">1</span>;c&lt;=<span class="built_in">ceil</span>((<span class="number">1.0</span>*mx)/(<span class="number">1.0</span>*i));c++){</span><br><span class="line">                <span class="type">int</span> l=<span class="built_in">lower_bound</span>(a<span class="number">+1</span>,a+n<span class="number">+1</span>,i*(c<span class="number">-1</span>)<span class="number">+1</span>)-a;</span><br><span class="line">                <span class="type">int</span> r=<span class="built_in">upper_bound</span>(a<span class="number">+1</span>,a+n<span class="number">+1</span>,i*c)-a<span class="number">-1</span>;</span><br><span class="line">                <span class="comment">// cout&lt;&lt;i*(c-1)+1&lt;&lt;" "&lt;&lt;i*c&lt;&lt;" "&lt;&lt;l&lt;&lt;" "&lt;&lt;r&lt;&lt;endl;</span></span><br><span class="line">                <span class="keyword">if</span>(l&gt;r) <span class="keyword">continue</span>;</span><br><span class="line">                tmp=<span class="built_in">query</span>(l,r);</span><br><span class="line">                <span class="comment">// cout&lt;&lt;l&lt;&lt;" "&lt;&lt;r&lt;&lt;" "&lt;&lt;tmp.k1&lt;&lt;" "&lt;&lt;tmp.idx&lt;&lt;" "&lt;&lt;tmp.k2&lt;&lt;endl;</span></span><br><span class="line">                <span class="keyword">if</span>(tmp.k1*c&gt;ad.k1){</span><br><span class="line">                    ad.k2=<span class="built_in">max</span>(ad.k1,tmp.k2*c);</span><br><span class="line">                    ad.k1=tmp.k1*c;</span><br><span class="line">                    ad.idx=tmp.idx;</span><br><span class="line">                }<span class="keyword">else</span> <span class="keyword">if</span>(tmp.k1*c&lt;ad.k1){</span><br><span class="line">                    ad.k2=<span class="built_in">max</span>(ad.k2,tmp.k1*c);</span><br><span class="line">                }<span class="keyword">else</span>{</span><br><span class="line">                    ad.idx=<span class="number">-1</span>;</span><br><span class="line">                    ad.k2=<span class="built_in">max</span>(ad.k2,tmp.k2*c);</span><br><span class="line">                }</span><br><span class="line">            }</span><br><span class="line">            <span class="comment">// cout&lt;&lt;ad.k1&lt;&lt;" "&lt;&lt;ad.idx&lt;&lt;" "&lt;&lt;ad.k2&lt;&lt;endl;</span></span><br><span class="line">            <span class="keyword">if</span>(ad.idx==<span class="number">-1</span>) <span class="keyword">continue</span>;</span><br><span class="line">            ans[ad.idx]=<span class="built_in">max</span>(ans[ad.idx],ad.k1-ad.k2);</span><br><span class="line">        }</span><br><span class="line"></span><br><span class="line">        <span class="keyword">for</span>(<span class="type">int</span> i=<span class="number">1</span>;i&lt;=n;i++) cout&lt;&lt;ans[i]&lt;&lt;<span class="string">" "</span>;</span><br><span class="line">        cout&lt;&lt;endl;</span><br><span class="line">    }</span><br><span class="line">    </span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">}</span><br></pre></td></tr></table></figure>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/CodeForces/" class="tag">#CodeForces</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2023/09/30/CF1882/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">CF1882</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2023/09/19/ABC320/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">ABC320</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>

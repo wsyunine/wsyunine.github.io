@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>瞎做到的好题 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="瞎做到的好题 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2023/10/13/good-problem/index.html" />
+  
+  <meta property="og:image" content="/images/10.png" />
+  
+  <meta property="og:article:published_time" content="2023-10-13T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">735</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 2 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2023-10-13</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E7%AE%97%E6%B3%95/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 算法</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/DP/">#DP</a>
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/%E6%80%9D%E7%BB%B4%E9%A2%98/">#思维题</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/算法/">算法</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>October</span>
+                    <span>13,</span>
+                    <span>2023</span>
+                    
+                </div>
+                
+
+                <h1 class="title">瞎做到的好题</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <p>写在前面：随便刷到的好题</p>
+<span id="more"></span>
+<h2 id="abc288d">ABC288D</h2>
+<p>有差分和剩余系的思想，但是不用真的差分，把整个序列按 <span class="math inline">%<em>k</em></span>
+分类，会发现，每次只改变每一类数中的一个，所以要想把所有数消成 <span class="math inline">0</span>，只需要区间内每类数之和相等即可，挨个消，消到最后，一定可以整成
+<span class="math inline">(<em>a</em> <em>a</em> <em>a</em> <em>a</em>...<em>a</em>|0 0 0...)</span>
+这种形式</p>
+<h2 id="p9753">P9753</h2>
+<p>跟括号匹配一点都不一样</p>
+<p>首先要找两个相邻且相同的字符，然后才能往外消，不妨设 <span class="math inline"><em>r</em><sub><em>i</em></sub></span> 为第 <span class="math inline"><em>i</em></span> 个字符往后最小的 <span class="math inline"><em>j</em></span>，使 <span class="math inline">[<em>i</em>, <em>j</em>]</span> 可被消除，然后 <span class="math inline"><em>c</em><em>n</em><em>t</em><sub><em>i</em></sub></span>
+表示从第 <span class="math inline"><em>i</em></span>
+个字符跳多少段最小可消除段才能到不能跳为止，答案就是 <span class="math inline">∑<em>c</em><em>n</em><em>t</em><sub><em>i</em></sub></span></p>
+<p>至于 <span class="math inline"><em>r</em><sub><em>i</em></sub></span>
+转移，需要只需要再记录一个 <span class="math inline"><em>n</em><em>x</em><em>t</em><sub><em>i</em>, <em>j</em></sub></span>
+表示从 <span class="math inline"><em>i</em></span> 开始跳可消除段，跳到
+<span class="math inline"><em>j</em></span>
+这个字符的所在下标，倒序遍历就行了</p>
+<h2 id="p5369">P5369</h2>
+<p>数据范围可以看出来是状压 <span class="math inline"><em>D</em><em>P</em></span></p>
+<p>考虑最大前缀和有什么性质，假设从 <span class="math inline"><em>a</em><sub>1</sub></span> 加到 <span class="math inline"><em>a</em><sub><em>k</em></sub></span>
+为最大前缀和（<span class="math inline"><em>k</em></span>
+为满足条件的最大 <span class="math inline"><em>k</em></span>） ：</p>
+<ol type="1">
+<li><p>在 <span class="math inline">[1, <em>k</em>]</span>
+区间内，所有的后缀和都 <span class="math inline"> ≥ 0</span>，除了整体，整体可以 <span class="math inline"> &lt; 0</span>，因为必须要算上一个数</p></li>
+<li><p>在 <span class="math inline">[<em>k</em> + 1, <em>n</em>]</span>
+区间内 ，所有的前缀和都 <span class="math inline"> &lt; 0</span></p></li>
+</ol>
+<p>所以对于每个状态 <span class="math inline"><em>S</em></span>，我们记录用全集合内的元素可以满足
+1. 的方案数 <span class="math inline"><em>f</em>[<em>S</em>]</span>
+以及可以满足 2. 的方案数 <span class="math inline"><em>g</em>[<em>S</em>]</span></p>
+<p>对于 <span class="math inline"><em>f</em>[<em>S</em>]</span>
+的特殊情况，我们可以多开一维 <span class="math inline">0/1</span>，记录是否整体 <span class="math inline"> &lt; 0</span></p>
+<p>关于转移，用向外转移，即 <span class="math inline"><em>g</em>[<em>S</em>|<em>i</em>]+ = <em>g</em>[<em>S</em>](<em>s</em><em>u</em><em>m</em>[<em>S</em>|<em>i</em>] &lt; 0)</span>
+就不会漏辣</p>
+<h2 id="icpc_nanjing_d">2022ICPC_Nanjing_D</h2>
+<p>乐子题，打表看出来最后一定会成为一个不变的序列，只有第一个数与别的数不同，是其他数的两倍，那个
+<span class="math inline">2022<sup>1204</sup></span> 可以看成无限次</p>
+<h2 id="ccpc_guangzhou_h">2022CCPC_Guangzhou_H</h2>
+<p>直接想嘛，记录每个序列里没有的数的奇偶性，A一定填奇数更优，B一定填偶数更优，直接模拟</p>
+<h2 id="icpc_jinan_e">2022ICPC_Jinan_E</h2>
+<p>每次滑动进出的元素奇偶性相同，考虑根据奇偶性一定相同的元素分块，有
+<span class="math inline"><em>n</em>%<em>k</em></span> 个大小为 <span class="math inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="1.197ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 529 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="a=\lfloor\frac nk \rfloor +1"><g data-mml-node="mi" data-latex="a"><path data-c="1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"></path></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.798ex;" xmlns="http://www.w3.org/2000/svg" width="6.353ex" height="2.495ex" role="img" focusable="false" viewBox="0 -750 2808 1102.8"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="a=\lfloor\frac nk \rfloor +1"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mo" data-latex="\lfloor" transform="translate(1055.8,0)"><path data-c="230A" d="M393-202L220-202L220 726C220 742 212 750 197 750C182 750 174 742 174 726L174-250L393-250C408-250 416-242 416-226C416-214 405-202 393-202Z"></path></g><g data-mml-node="mfrac" data-latex="\frac nk" transform="translate(1499.8,0)"><g data-mml-node="mi" transform="translate(220,394) scale(0.707)" data-latex="n"><path data-c="1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"></path></g><g data-mml-node="mi" transform="translate(247.9,-345) scale(0.707)" data-latex="k"><path data-c="1D458" d="M409 353C409 327 423 314 450 314C485 314 508 345 508 379C508 418 476 445 437 445C392 445 344 415 291 356C250 311 217 282 190 269L291 679C289 688 287 694 274 694C242 694 166 685 154 684C139 682 132 675 132 660C132 650 141 645 159 645C178 645 204 646 204 632L59 43C56 32 55 25 55 21C55 0 66-11 87-11C104-11 117-3 124 12C129 21 147 92 179 226C231 221 286 196 286 146C286 131 279 101 279 91C279 34 316-11 373-11C431-11 470 41 490 145C490 154 485 159 475 159C466 159 460 152 457 138C435 59 408 19 375 19C357 19 348 33 348 61C348 77 360 131 360 147C360 204 314 239 221 253C244 269 270 292 298 322C326 352 346 371 359 382C386 404 412 415 435 415C445 415 453 413 459 409C432 404 409 379 409 353Z"></path></g><rect width="624.3" height="60" x="120" y="220"></rect></g><g data-mml-node="mo" data-latex="\rfloor" transform="translate(2364,0)"><path data-c="230B" d="M51-250L270-250L270 726C270 742 262 750 247 750C232 750 224 742 224 726L224-202L51-202C36-202 28-210 28-226C28-242 36-250 51-250Z"></path></g></g></g></svg><mjx-break size="3"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="3.394ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 1500.2 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="a=\lfloor\frac nk \rfloor +1"><g data-mml-node="mo" data-latex="+"><path data-c="2B" d="M698 274L413 274L413 559C413 575 405 583 389 583C373 583 365 575 365 559L365 274L80 274C64 274 56 266 56 250C56 234 64 226 80 226L365 226L365-59C365-75 373-83 389-83C405-83 413-75 413-59L413 226L698 226C714 226 722 234 722 250C722 263 711 274 698 274Z"></path></g><g data-mml-node="mn" data-latex="1" transform="translate(1000.2,0)"><path data-c="31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"></path></g></g></g></svg></mjx-container></span> 的块，有 <span class="math inline"><em>n</em> − <em>n</em>%<em>k</em></span> 个大小为
+<span class="math inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="0.971ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 429 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="b= \lfloor \frac nk \rfloor"><g data-mml-node="mi" data-latex="b"><path data-c="1D44F" d="M281 445C245 445 209 428 174 394L243 679C241 688 238 694 226 694C193 694 120 685 107 684C92 682 84 675 84 660C84 650 93 645 112 645C131 645 157 646 157 632C157 628 152 608 143 571L63 249C52 207 47 173 47 148C47 62 93-11 175-11C240-11 297 22 347 89C392 151 415 216 415 283C415 370 364 445 281 445M279 415C318 415 337 385 337 326C337 299 331 263 319 218C297 133 268 75 233 44C213 27 194 19 175 19C134 19 114 51 114 115C114 137 119 170 129 214L151 304C154 319 159 330 165 338C204 389 242 415 279 415Z"></path></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.798ex;" xmlns="http://www.w3.org/2000/svg" width="6.353ex" height="2.495ex" role="img" focusable="false" viewBox="0 -750 2808 1102.8"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="b= \lfloor \frac nk \rfloor"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mo" data-latex="\lfloor" transform="translate(1055.8,0)"><path data-c="230A" d="M393-202L220-202L220 726C220 742 212 750 197 750C182 750 174 742 174 726L174-250L393-250C408-250 416-242 416-226C416-214 405-202 393-202Z"></path></g><g data-mml-node="mfrac" data-latex="\frac nk" transform="translate(1499.8,0)"><g data-mml-node="mi" transform="translate(220,394) scale(0.707)" data-latex="n"><path data-c="1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"></path></g><g data-mml-node="mi" transform="translate(247.9,-345) scale(0.707)" data-latex="k"><path data-c="1D458" d="M409 353C409 327 423 314 450 314C485 314 508 345 508 379C508 418 476 445 437 445C392 445 344 415 291 356C250 311 217 282 190 269L291 679C289 688 287 694 274 694C242 694 166 685 154 684C139 682 132 675 132 660C132 650 141 645 159 645C178 645 204 646 204 632L59 43C56 32 55 25 55 21C55 0 66-11 87-11C104-11 117-3 124 12C129 21 147 92 179 226C231 221 286 196 286 146C286 131 279 101 279 91C279 34 316-11 373-11C431-11 470 41 490 145C490 154 485 159 475 159C466 159 460 152 457 138C435 59 408 19 375 19C357 19 348 33 348 61C348 77 360 131 360 147C360 204 314 239 221 253C244 269 270 292 298 322C326 352 346 371 359 382C386 404 412 415 435 415C445 415 453 413 459 409C432 404 409 379 409 353Z"></path></g><rect width="624.3" height="60" x="120" y="220"></rect></g><g data-mml-node="mo" data-latex="\rfloor" transform="translate(2364,0)"><path data-c="230B" d="M51-250L270-250L270 726C270 742 262 750 247 750C232 750 224 742 224 726L224-202L51-202C36-202 28-210 28-226C28-242 36-250 51-250Z"></path></g></g></g></svg></mjx-container></span> 的块，解
+<span class="math inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="2.491ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 1101 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="ax+by=\lfloor \frac n2 \rfloor"><g data-mml-node="mi" data-latex="a"><path data-c="1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"></path></g><g data-mml-node="mi" data-latex="x" transform="translate(529,0)"><path data-c="1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"></path></g></g></g></svg><mjx-break size="3"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="4.342ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 1919.2 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="ax+by=\lfloor \frac n2 \rfloor"><g data-mml-node="mo" data-latex="+"><path data-c="2B" d="M698 274L413 274L413 559C413 575 405 583 389 583C373 583 365 575 365 559L365 274L80 274C64 274 56 266 56 250C56 234 64 226 80 226L365 226L365-59C365-75 373-83 389-83C405-83 413-75 413-59L413 226L698 226C714 226 722 234 722 250C722 263 711 274 698 274Z"></path></g><g data-mml-node="mi" data-latex="b" transform="translate(1000.2,0)"><path data-c="1D44F" d="M281 445C245 445 209 428 174 394L243 679C241 688 238 694 226 694C193 694 120 685 107 684C92 682 84 675 84 660C84 650 93 645 112 645C131 645 157 646 157 632C157 628 152 608 143 571L63 249C52 207 47 173 47 148C47 62 93-11 175-11C240-11 297 22 347 89C392 151 415 216 415 283C415 370 364 445 281 445M279 415C318 415 337 385 337 326C337 299 331 263 319 218C297 133 268 75 233 44C213 27 194 19 175 19C134 19 114 51 114 115C114 137 119 170 129 214L151 304C154 319 159 330 165 338C204 389 242 415 279 415Z"></path></g><g data-mml-node="mi" data-latex="y" transform="translate(1429.2,0)"><path data-c="1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"></path></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.781ex;" xmlns="http://www.w3.org/2000/svg" width="6.353ex" height="2.477ex" role="img" focusable="false" viewBox="0 -750 2808 1095"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="ax+by=\lfloor \frac n2 \rfloor"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mo" data-latex="\lfloor" transform="translate(1055.8,0)"><path data-c="230A" d="M393-202L220-202L220 726C220 742 212 750 197 750C182 750 174 742 174 726L174-250L393-250C408-250 416-242 416-226C416-214 405-202 393-202Z"></path></g><g data-mml-node="mfrac" data-latex="\frac n2" transform="translate(1499.8,0)"><g data-mml-node="mi" transform="translate(220,394) scale(0.707)" data-latex="n"><path data-c="1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"></path></g><g data-mml-node="mn" transform="translate(255.4,-345) scale(0.707)" data-latex="2"><path data-c="32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"></path></g><rect width="624.3" height="60" x="120" y="220"></rect></g><g data-mml-node="mo" data-latex="\rfloor" transform="translate(2364,0)"><path data-c="230B" d="M51-250L270-250L270 726C270 742 262 750 247 750C232 750 224 742 224 726L224-202L51-202C36-202 28-210 28-226C28-242 36-250 51-250Z"></path></g></g></g></svg></mjx-container></span>
+这个方程，用exgcd求出一个特殊解 <span class="math inline">(<em>x</em><sub>0</sub>, <em>y</em><sub>0</sub>)</span>
+好了，然后通解就是 <span class="math inline">(<em>x</em><sub>0</sub> + <em>m</em><em>b</em>, <em>y</em><sub>0</sub> − <em>m</em><em>a</em>)</span>，根据限制分别求出来
+<span class="math inline"><em>m</em></span> 的取值范围，看看有无交集</p>
+<p>是个小nb题</p>
+<p>代码放这了</p>
+<figure class="highlight c++"><table><tr><td class="code"><pre><span class="line"><span class="comment">//头文件</span></span><br><span class="line"><span class="type">int</span> t;</span><br><span class="line"><span class="type">int</span> n,k,p,q;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">exgcd</span><span class="params">(<span class="type">int</span> &amp;x,<span class="type">int</span> &amp;y,<span class="type">int</span> a,<span class="type">int</span> b)</span></span>{</span><br><span class="line">    <span class="keyword">if</span>(b==<span class="number">0</span>){x=<span class="number">1</span>,y=<span class="number">0</span>;<span class="keyword">return</span> a;}</span><br><span class="line">    <span class="type">int</span> g=<span class="built_in">exgcd</span>(y,x,b,a%b);</span><br><span class="line">    y-=(a/b)*x;</span><br><span class="line">    <span class="keyword">return</span> g;</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span></span>{</span><br><span class="line"></span><br><span class="line">    <span class="built_in">read</span>(t);</span><br><span class="line">    <span class="keyword">while</span>(t--){</span><br><span class="line">        <span class="built_in">read</span>(n),<span class="built_in">read</span>(k);</span><br><span class="line">        <span class="type">int</span> a,b,x,y;</span><br><span class="line"></span><br><span class="line">        a=n/k<span class="number">+1</span>,b=n/k;</span><br><span class="line">        p=n%k,q=k-p;</span><br><span class="line">        <span class="type">int</span> g=<span class="built_in">exgcd</span>(x,y,a,b);</span><br><span class="line">        <span class="keyword">if</span>((n/<span class="number">2</span>)%g!=<span class="number">0</span>){cout&lt;&lt;<span class="string">"No"</span>&lt;&lt;endl;<span class="keyword">continue</span>;}</span><br><span class="line"></span><br><span class="line">        x*=(n/<span class="number">2</span>)/g;</span><br><span class="line">        y*=(n/<span class="number">2</span>)/g;</span><br><span class="line">        </span><br><span class="line">        <span class="type">int</span> l1=-x/b,l2=(y-q)/a;</span><br><span class="line">        <span class="keyword">if</span>(l1*b+x&lt;<span class="number">0</span>) l1++;</span><br><span class="line">        <span class="keyword">if</span>(y-l2*a&gt;q) l2++;</span><br><span class="line">        <span class="type">int</span> r1=(p-x)/b,r2=y/a;</span><br><span class="line">        <span class="keyword">if</span>(r1*b+x&gt;p) r1--;</span><br><span class="line">        <span class="keyword">if</span>(y-r2*a&lt;<span class="number">0</span>) r2--;</span><br><span class="line">        <span class="keyword">if</span>(<span class="built_in">max</span>(l1,l2)&lt;=<span class="built_in">min</span>(r1,r2)) cout&lt;&lt;<span class="string">"Yes"</span>&lt;&lt;endl;</span><br><span class="line">        <span class="keyword">else</span> cout&lt;&lt;<span class="string">"No"</span>&lt;&lt;endl;</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">}</span><br></pre></td></tr></table></figure>
+<h2 id="ccpc_mianyang_g">2022CCPC_Mianyang_G</h2>
+<p>纯模拟，但是有意思的地方在于对时间复杂度的预测，为什么暴力能过，因为在一个
+<span class="math inline"><em>n</em></span> 的排列里面，极值最多只可能有
+<span class="math inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.781ex;" xmlns="http://www.w3.org/2000/svg" width="1.955ex" height="2.379ex" role="img" focusable="false" viewBox="0 -706.5 864.3 1051.5"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac n2"><g data-mml-node="mfrac" data-latex="\frac n2"><g data-mml-node="mi" transform="translate(220,394) scale(0.707)" data-latex="n"><path data-c="1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"></path></g><g data-mml-node="mn" transform="translate(255.4,-345) scale(0.707)" data-latex="2"><path data-c="32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"></path></g><rect width="624.3" height="60" x="120" y="220"></rect></g></g></g></svg></mjx-container></span> 个，所以模拟最劣复杂度为
+<span class="math inline"><em>O</em>(<em>n</em>log <em>n</em>)</span></p>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/DP/" class="tag">#DP</a><a href="/tags/思维题/" class="tag">#思维题</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2023/10/17/number-of-STs-on-CG/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">有关完全图中生成树数量问题的思考</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2023/09/30/CF1882/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">CF1882</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>

@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>CMU15445听课笔记 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="CMU15445听课笔记 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2024/12/09/CMU15445-learning-note/index.html" />
+  
+  <meta property="og:image" content="/images/CMU15445.webp" />
+  
+  <meta property="og:article:published_time" content="2024-12-09T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">1516</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 5 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2024-12-09</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E5%85%AC%E5%BC%80%E8%AF%BE/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 公开课</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/CMU/">#CMU</a>
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/Databases/">#Databases</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/公开课/">公开课</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>December</span>
+                    <span>9,</span>
+                    <span>2024</span>
+                    
+                </div>
+                
+
+                <h1 class="title">CMU15445听课笔记</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <p>学一学CMU的15445，<a
+target="_blank" rel="noopener" href="https://15445.courses.cs.cmu.edu/fall2024/">课程地址</a></p>
+<span id="more"></span>
+<h2 id="lecture-01---relational-model-algebra">Lecture #01 - Relational
+Model &amp; Algebra</h2>
+<p><a
+target="_blank" rel="noopener" href="https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf">Notes</a></p>
+<p>一些有关关系型数据库的概念，一些关系源语</p>
+<hr />
+<h2 id="lecture-02---modern-sql">Lecture #02 - Modern SQL</h2>
+<p><a
+target="_blank" rel="noopener" href="https://15445.courses.cs.cmu.edu/fall2024/notes/02-modernsql.pdf">Notes</a></p>
+<p>彩蛋：Andy 教授在课上播放了在若干年前他教他的女儿写第一条 SQL
+查询语句的视频，太可爱了</p>
+<p><img src="https://p.ipic.vip/bsbxw9.png" alt="image-20250110223425109" style="zoom:50%;" /></p>
+<p>不同 DBMS 所使用的 SQL 语法有所不同，但最后都要有分号！！！</p>
+<p>补充一些之前没有学习到并且很重要的 SQL 语句</p>
+<ul>
+<li><p>窗口函数（Window Function）是 SQL
+中一种可以在查询结果中对一组行进行计算的函数。与聚合函数（如
+SUM、AVG、COUNT
+等）不同，聚合函数会对一组行返回一个单一的值，而窗口函数可以对每一行单独进行计算，并且仍然保留查询结果中的所有行（MySQL
+不支持）</p>
+<p><figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">SELECT</span> 列<span class="number">1</span>, 列<span class="number">2</span>, </span><br><span class="line">       窗口函数() <span class="keyword">OVER</span> (</span><br><span class="line">           <span class="keyword">PARTITION</span> <span class="keyword">BY</span> 列名 </span><br><span class="line">           <span class="keyword">ORDER</span> <span class="keyword">BY</span> 列名 </span><br><span class="line">           <span class="keyword">ROWS</span><span class="operator">/</span><span class="keyword">RANGE</span> <span class="keyword">BETWEEN</span> </span><br><span class="line">           UNBOUNDED PRECEDING <span class="keyword">AND</span> <span class="keyword">CURRENT</span> <span class="type">ROW</span></span><br><span class="line">       )</span><br><span class="line"><span class="keyword">FROM</span> 表名;</span><br></pre></td></tr></table></figure></p>
+<ol type="1">
+<li>窗口函数：指你使用的函数（如
+<code>ROW_NUMBER()</code>、<code>RANK()</code>、<code>SUM()</code>、<code>AVG()</code>、<code>LEAD()</code>、<code>LAG()</code>
+等）</li>
+<li><code>OVER()</code> 子句：定义了窗口，也就是窗口函数操作的行集 -
+<code>PARTITION BY</code>：用来将结果集分成不同的分区，每个分区会单独计算窗口函数。类似于
+<code>GROUP BY</code> -
+<code>ORDER BY</code>：定义了每个分区中行的排序，通常是需要的，特别是对于
+<code>ROW_NUMBER()</code>、<code>RANK()</code> 这样的函数 -
+<code>ROWS/RANGE</code>：定义了窗口框架，决定哪些行会被包含在每次计算中</li>
+</ol></li>
+<li><p>横向查询（Lateral Join）是 SQL
+中的一种连接类型，它允许子查询引用来自外部查询的列。具体来说，LATERAL
+关键字使得子查询在每一行外部查询的结果集时可以“横向”展开，从而为每一行产生不同的结果</p>
+<p>简单来说，LATERAL
+使得子查询在查询执行过程中能够访问外部查询的每一行数据，而不像普通的子查询那样仅仅返回一个固定结果</p></li>
+<li><p>Common Table Expressions (CTEs) 是 SQL
+中的一种构造方式，它允许你定义一个临时结果集（类似于视图），并在查询的其他部分引用它。CTE
+提高了查询的可读性和可维护性，特别是在处理复杂的查询时。CTE 是通过使用
+WITH
+关键字来定义的，它通常用于临时计算、递归查询或者分步解决复杂查询的问题</p>
+<p><figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">WITH</span> cte_name <span class="keyword">AS</span> (</span><br><span class="line">    <span class="comment">-- 子查询</span></span><br><span class="line">    <span class="keyword">SELECT</span> column1, column2</span><br><span class="line">    <span class="keyword">FROM</span> <span class="keyword">table</span></span><br><span class="line">    <span class="keyword">WHERE</span> <span class="keyword">condition</span></span><br><span class="line">)</span><br><span class="line"><span class="keyword">SELECT</span> <span class="operator">*</span> <span class="keyword">FROM</span> cte_name;</span><br></pre></td></tr></table></figure></p></li>
+</ul>
+<hr />
+<h2 id="lecture-03---database-storage-i">Lecture #03 - Database Storage
+I</h2>
+<p><a
+target="_blank" rel="noopener" href="https://15445.courses.cs.cmu.edu/fall2024/notes/03-storage1.pdf">Notes</a></p>
+<p>Andy 教授说话太快了 T_T</p>
+<p>focus on Disk-oriented DBMS</p>
+<p><img src="https://p.ipic.vip/2z04uj.png" alt="image-20250111144703544" style="zoom:80%;" /></p>
+<p>这个机制很像 OS 中的 Virtual Memory 的实现，Buffer Pool 类似 TLB</p>
+<p>本节主要讨论 DBMS 如何在磁盘文件中组织数据</p>
+<ol type="1">
+<li><p>The DBMS stores a databases as one or more files on disk
+typically in a proprietary format</p></li>
+<li><p>the storage manager
+负责将数据以页面的形式组织在文件中，同时追踪数据读写和可用空间，通常不建立和维护页面副本</p></li>
+<li><p>数据（tuples, meta-data, indexes, log records…）在文件中以 pages
+的形式被存储</p>
+<ul>
+<li><p>有些 DBMS 要求页面 self-contained (e.g., Oracle)，原因是在
+disaster recovery 时可以恢复尽可能多的数据</p></li>
+<li><p>每个页有唯一的 page ID 便于检索，the DBMS uses an indirection
+layer to map page IDs to physical locations</p></li>
+<li><p>三种 page：Hardware Page (usually 4KB), OS Page (usually 4KB, x64
+2MB/1GB), Database Page (512B-32KB)</p></li>
+<li><p>A hardware page is the largest block of data that the storage
+device can guarantee failsafe writes</p></li>
+</ul></li>
+<li><p>大部分 DBMSs 以 Heap File Organization 的方式组织文件中的
+pages</p>
+<ul>
+<li><p>A heap file is an unordered collection of pages with tuples that
+are stored in random order.</p>
+<p><img src="https://p.ipic.vip/5fblb5.png" alt="image-20250112021218141" style="zoom:80%;" /></p></li>
+</ul></li>
+<li><p>Every page contains a header of meta-data about the page’s
+contents (e.g., page size, checksum, DBMS version, transaction
+visibility, compression/encoding meta-data, schema information, data
+summary/sketches)</p></li>
+<li><p>页面中组织数据三种方式：Tuple-oriented Storage, Log-structured
+Storage, Index-organized Storage</p></li>
+<li><p>Tuple-oriented Storage 的一种普遍的实现方式：slotted pages</p>
+<p><img src="https://p.ipic.vip/qm12mh.png" alt="image-20250112030826236" style="zoom:80%;" /></p>
+<ul>
+<li>插入一个新元组：
+<ul>
+<li>检查 page directory 找到一个有 free slot 的 page</li>
+<li>如果不在内存中的话从磁盘中检索该 page</li>
+<li>检查 slot array 找到可以盛下的空位</li>
+</ul></li>
+<li>利用 Record ID 更新已有的元组:
+<ul>
+<li>检查 page directory 找到 page 位置</li>
+<li>如果不在内存中的话从磁盘中检索该 page</li>
+<li>检查 slot array 找到偏移量</li>
+<li>如果新数据可以盛下就覆盖原有数据，否则把原有数据标记删除，在新页面插入一个新版本</li>
+</ul></li>
+</ul></li>
+<li><p>Record IDs: The DBMS assigns each logical tuple a unique record
+identifier that that represents its physical location in the database
+(but shouldn’t be relied on to fetch data)</p></li>
+</ol>
+<p>最后 tuple layout 的部分 Andy 教授没有讲完，有一些疑惑问了
+ChatGPT，记录一下</p>
+<ol start="9" type="1">
+<li>A tuple is essentially a sequence of bytes. <strong>These bytes do
+not have to be contiguous.</strong> 这个下一节的
+<code>large value</code> 会提到</li>
+<li>tuple 存储的时候也有自己的 header，主要存储 Visibility
+info（事务信息，支持并发控制）和 Null Bitmap（空值位图），不存储每个
+attribute 的类型，这个下一节的 <code>system catalogs</code> 会提到</li>
+<li>Denormalize: If two tables are related, the DBMS can “pre-join”
+them, so the tables end up on the same page. This makes reads faster
+since the DBMS only has to load in one page rather than two separate
+pages. However, it makes updates more expensive since the DBMS needs
+more space for each tuple</li>
+</ol>
+<hr />
+<h2 id="lecture-04---database-storage-ii">Lecture #04 - Database Storage
+II</h2>
+<p><a
+target="_blank" rel="noopener" href="https://15445.courses.cs.cmu.edu/fall2024/notes/04-storage2.pdf">Notes</a></p>
+<h3 id="log-structured-storage">Log-Structured Storage</h3>
+<p>查询/修改过程：</p>
+<p><img src="https://p.ipic.vip/fsm2r4.png" alt="image-20250112062356080" style="zoom:80%;" /></p>
+<p><img src="https://p.ipic.vip/v4hnac.png" alt="image-20250112062425849" style="zoom:80%;" /></p>
+<p>SummaryTable 会告诉你你要找的数据在不在某一个 level</p>
+<p><img src="https://p.ipic.vip/eq4xv1.png" alt="image-20250112064529446" style="zoom:80%;" /></p>
+<p>SSTables 的压缩过程：</p>
+<p><img src="https://p.ipic.vip/25wsoa.png" alt="image-20250112065519014" style="zoom:80%;" /></p>
+<p>缺点：</p>
+<ul>
+<li>写放大（Write-Amplification）：在一个写操作后，这个操作会被重写若干次</li>
+<li>压缩成本高（Compaction is expensive）</li>
+</ul>
+<p>Ideal for write-heavy workloads because it maximizes sequential disk
+I/O</p>
+<h3 id="index-organized-storage">Index-Organized Storage</h3>
+<p>B+树为例</p>
+<p><img src="https://p.ipic.vip/n9yx03.png" alt="image-20250112070825294" style="zoom:80%;" /></p>
+<h3 id="tuple-storage">Tuple Storage</h3>
+<ol type="1">
+<li>Data 只是一些 bytes，类型甚至是 unsigned char*，我们需要
+<code>reinterpret_cast&lt;int32_t*&gt;(address)</code> （在C++中）</li>
+<li>为了使查询快速，我们要保证 tuple 的属性值是字节对齐的</li>
+<li>不一样的属性顺序排序可能会影响存储 tuple 的大小</li>
+</ol>
+<h3 id="data-representation">Data Representation</h3>
+<ol type="1">
+<li><p>单/双精度会有 rounding error，如果不能接受，使用 fixed precision
+numbers，如 numeric 和 decimal</p></li>
+<li><p>NULL Data Types</p>
+<ul>
+<li>Row-stores: Null Column Bitmap Header</li>
+<li>Column-stores: Special Valuew</li>
+<li>Per Attribute Null Flag，会打乱对齐，不建议</li>
+</ul></li>
+<li><p>处理 large values</p>
+<p>如果一个值需要的存储空间大于一个页了，DBMS 会将其存储在 overflow
+storage pages</p>
+<p><img src="https://p.ipic.vip/1ehuqg.png" alt="image-20250113230311835" style="zoom:80%;" /></p>
+<p>一些系统允许把 large value 存在外部文件里，类型为 BLOB，但是 DBMS
+就管不了了</p></li>
+</ol>
+<hr />
+<h2 id="section"></h2>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/CMU/" class="tag">#CMU</a><a href="/tags/Databases/" class="tag">#Databases</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2024/12/09/CMU15445-learning-note-pro/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">CMU15445项目笔记</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2024/12/04/Mysql-learning-2/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">MySQL 学习笔记进阶篇</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>

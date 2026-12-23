@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>MySQL 学习笔记基础篇 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="MySQL 学习笔记基础篇 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2024/11/22/Mysql-learning-1/index.html" />
+  
+  <meta property="og:image" content="/images/12.png" />
+  
+  <meta property="og:article:published_time" content="2024-11-22T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">2570</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 8 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2024-11-22</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 数据库</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/Databases/">#Databases</a>
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/MySQL/">#MySQL</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/数据库/">数据库</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>November</span>
+                    <span>22,</span>
+                    <span>2024</span>
+                    
+                </div>
+                
+
+                <h1 class="title">MySQL 学习笔记基础篇</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <p>数据库基础学习</p>
+<span id="more"></span>
+<h2 id="一mysql-数据库的数据模型">一、MySQL 数据库的数据模型</h2>
+<p><strong>用户</strong>登录访问 <span class="math inline"><em>M</em><em>y</em><em>S</em><em>Q</em><em>L</em></span>
+<strong>数据库</strong>，<strong>数据库</strong>下存放若干<strong>表</strong>，<strong>表</strong>中存储<strong>信息</strong>。</p>
+<h2 id="二sql-语法通用">二、SQL 语法——通用</h2>
+<ol type="1">
+<li>单行或多行书写，分号结尾；</li>
+<li>可空格、缩进；</li>
+<li><span class="math inline"><em>M</em><em>y</em><em>S</em><em>Q</em><em>L</em></span>
+的 <span class="math inline"><em>S</em><em>Q</em><em>L</em></span>
+语句不区分大小写，关键字建议大写；</li>
+<li>单行注释用 <code>-- something</code> 或
+<code># something</code>；</li>
+<li>多行注释用 <code>/* something */</code>。</li>
+</ol>
+<h2 id="三sql-语法ddl">三、SQL 语法——DDL</h2>
+<p><span class="math inline"><em>D</em><em>D</em><em>L</em></span> 全称
+<span class="math inline"><em>D</em><em>a</em><em>t</em><em>a</em> <em>D</em><em>e</em><em>f</em><em>i</em><em>n</em><em>i</em><em>t</em><em>i</em><em>o</em><em>n</em> <em>L</em><em>a</em><em>n</em><em>g</em><em>u</em><em>a</em><em>g</em><em>e</em></span>，数据定义语言，用来定义数据库对象（数据库、表、字段）。</p>
+<ul>
+<li><p>数据库-查询</p>
+<ul>
+<li><p>查询所有数据库</p>
+<p><code>SHOW DATABASES;</code></p></li>
+<li><p>查询当前数据库</p>
+<p><code>SELECT DATABASE();</code></p></li>
+</ul></li>
+<li><p>数据库-创建</p>
+<p><code>CREATE DATABASE [IF NOT EXISTS] 数据库名 [DEFAULT CHARSET 字符集] [COLLATE 排序规则];</code></p></li>
+<li><p>数据库-删除</p>
+<p><code>DROP DATABASE [IF EXISTS] 数据库名;</code></p></li>
+<li><p>数据库-使用</p>
+<p><code>USE 数据库名;</code></p></li>
+<li><p>表-查询</p>
+<ul>
+<li><p>查询当前数据库所有表</p>
+<p><code>SHOW TABLES;</code></p></li>
+<li><p>查询表结构</p>
+<p><code>DESC 表名;</code></p></li>
+<li><p>查询指定表的建表语句</p>
+<p><code>SHOW CREATE TABLE 表名;</code></p></li>
+</ul></li>
+<li><p>表-创建</p>
+<p><figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">CREATE TABLE</span> 表名(</span><br><span class="line">	字段<span class="number">1</span> 字段<span class="number">1</span>类型 [COMMENT 字段<span class="number">1</span>注释],</span><br><span class="line">    字段<span class="number">2</span> 字段<span class="number">2</span>类型 [COMMENT 字段<span class="number">2</span>注释],</span><br><span class="line">    字段<span class="number">3</span> 字段<span class="number">3</span>类型 [COMMENT 字段<span class="number">3</span>注释],</span><br><span class="line">    ......</span><br><span class="line">    字段n 字段n类型 [COMMENT 字段n注释]</span><br><span class="line">) [comment 表注释];</span><br></pre></td></tr></table></figure></p></li>
+<li><p>表-修改</p>
+<ul>
+<li><p>添加字段</p>
+<p><code>ALTER TABLE 表名 ADD 字段名 类型(长度) [COMMENT 注释] [约束];</code></p></li>
+<li><p>修改数据类型</p>
+<p><code>ALTER TABLE 表名 MODIFY 字段名 新数据类型(长度);</code></p></li>
+<li><p>修改字段名和字段类型</p>
+<p><code>ALTER TABLE 表名 CHANGE 旧字段名 新字段名 类型(长度) [COMMENT 注释] [约束];</code></p></li>
+<li><p>删除字段</p>
+<p><code>ALTER TABLE 表名 DROP 字段名;</code></p></li>
+<li><p>修改表名</p>
+<p><code>ALTER TABLE 表名 RENAME TO 新表名;</code></p></li>
+</ul></li>
+<li><p>表-删除</p>
+<ul>
+<li><p>删除表</p>
+<p><code>DROP TABLE [IF EXISTS] 表名;</code></p></li>
+<li><p>删除指定表，并重新创建该表</p>
+<p><code>TRUNCATE TABLE 表名;</code></p></li>
+</ul></li>
+</ul>
+<p><strong>补充</strong>：<span class="math inline"><em>M</em><em>y</em><em>S</em><em>Q</em><em>L</em></span>
+的数据类型</p>
+<ol type="1">
+<li>数值类型</li>
+</ol>
+<table>
+<tbody align="center">
+<tr>
+<th>
+分类
+</th>
+<th>
+类型
+</th>
+<th>
+大小
+</th>
+<th>
+有符号(SIGNED)范围
+</th>
+<th>
+无符号(UNSIGNED)范围
+</th>
+</tr>
+<tr>
+<th rowspan="8">
+数值类型
+</th>
+<td>
+TINYINT
+</td>
+<td>
+1 byte
+</td>
+<td>
+[-128,127]
+</td>
+<td>
+[0,255]
+</td>
+</tr>
+<tr>
+<td>
+SMALLINT
+</td>
+<td>
+2 byte
+</td>
+<td>
+[-32768,32767]
+</td>
+<td>
+[0,65535]
+</td>
+</tr>
+<tr>
+<td>
+MEDIUMINT
+</td>
+<td>
+3 byte
+</td>
+<td>
+[-8388608,8388607]
+</td>
+<td>
+[0,16777215]
+</td>
+</tr>
+<tr>
+<td>
+INT/INTEGER
+</td>
+<td>
+4 byte
+</td>
+<td>
+[-2147483648,2147483647]
+</td>
+<td>
+[0,4294967295]
+</td>
+</tr>
+<tr>
+<td>
+BIGINT
+</td>
+<td>
+8 byte
+</td>
+<td>
+[-2<sup>63,2</sup>63-1]
+</td>
+<td>
+[0,2^64-1]
+</td>
+</tr>
+<tr>
+<td>
+FLOAT
+</td>
+<td>
+4 byte
+</td>
+<td>
+/
+</td>
+<td>
+/
+</td>
+</tr>
+<tr>
+<td>
+DOUBLE
+</td>
+<td>
+8 byte
+</td>
+<td>
+/
+</td>
+<td>
+/
+</td>
+</tr>
+<tr>
+<td>
+DECIMAL
+</td>
+<td>
+</td>
+<td>
+/
+</td>
+<td>
+/
+</td>
+</tr>
+</tbody>
+</table>
+<p>关于 <span class="math inline"><em>D</em><em>E</em><em>C</em><em>I</em><em>M</em><em>A</em><em>L</em></span>
+类型定义时传入两个参数 <span class="math inline">(<em>M</em>, <em>D</em>)</span>，<span class="math inline"><em>M</em></span> 表示精度，有效位数，<span class="math inline"><em>D</em></span> 表示标度，小数位数。</p>
+<ol start="2" type="1">
+<li>字符串类型</li>
+</ol>
+<table>
+<tbody align="center">
+<tr>
+<th>
+分类
+</th>
+<th>
+类型
+</th>
+<th>
+大小
+</th>
+<th>
+描述
+</th>
+</tr>
+<tr>
+<th rowspan="10">
+字符串类型
+</th>
+<td>
+CHAR
+</td>
+<td>
+0-255 bytes
+</td>
+<td>
+定长字符串
+</td>
+</tr>
+<tr>
+<td>
+VARCHAR
+</td>
+<td>
+0-65535 bytes
+</td>
+<td>
+变长字符串
+</td>
+</tr>
+<tr>
+<td>
+TINYBLOB
+</td>
+<td>
+0-255 bytes
+</td>
+<td>
+不超过255个字符的二进制数据
+</td>
+</tr>
+<tr>
+<td>
+TINYTEXT
+</td>
+<td>
+0-255 bytes
+</td>
+<td>
+短文本字符串
+</td>
+</tr>
+<tr>
+<td>
+BLOB
+</td>
+<td>
+0-65535 bytes
+</td>
+<td>
+二进制形式的长文本数据
+</td>
+</tr>
+<tr>
+<td>
+TEXT
+</td>
+<td>
+0-65535 bytes
+</td>
+<td>
+长文本数据
+</td>
+</tr>
+<tr>
+<td>
+MEDIUMBLOB
+</td>
+<td>
+0-16777215 bytes
+</td>
+<td>
+二进制形式的中等长度文本数据
+</td>
+</tr>
+<tr>
+<td>
+MEDIUMTEXT
+</td>
+<td>
+0-16777215 bytes
+</td>
+<td>
+中等长度文本数据
+</td>
+</tr>
+<tr>
+<td>
+LONGBLOB
+</td>
+<td>
+0-4294967295 bytes
+</td>
+<td>
+二进制形式的极大文本数据
+</td>
+</tr>
+<tr>
+<td>
+LONGTEXT
+</td>
+<td>
+0-4294967295 bytes
+</td>
+<td>
+极大文本数据
+</td>
+</tr>
+</tbody>
+</table>
+<p>后面传参是字符串长度</p>
+<ol start="3" type="1">
+<li>日期类型</li>
+</ol>
+<table>
+<tbody align="center">
+<tr>
+<th>
+分类
+</th>
+<th>
+类型
+</th>
+<th>
+大小
+</th>
+<th>
+范围
+</th>
+<th>
+格式
+</th>
+<th>
+描述
+</th>
+</tr>
+<tr>
+<th rowspan="5">
+日期类型
+</th>
+<td>
+DATE
+</td>
+<td>
+3
+</td>
+<td>
+1000-01-01 至 9999-12-31
+</td>
+<td>
+YYYY-MM-DD
+</td>
+<td>
+日期值
+</td>
+</tr>
+<tr>
+<td>
+TIME
+</td>
+<td>
+3
+</td>
+<td>
+-838:59:59 至 838:59:59
+</td>
+<td>
+HH:MM:SS
+</td>
+<td>
+时间值或持续时间
+</td>
+</tr>
+<tr>
+<td>
+YEAR
+</td>
+<td>
+1
+</td>
+<td>
+1901 至 2155
+</td>
+<td>
+YYYY
+</td>
+<td>
+年份值
+</td>
+</tr>
+<tr>
+<td>
+DATETIME
+</td>
+<td>
+8
+</td>
+<td>
+1000-01-01 00:00:00 至 9999-12-31 23:59:59
+</td>
+<td>
+YYYY-MM-DD HH:MM:SS
+</td>
+<td>
+混合日期和时间值
+</td>
+</tr>
+<tr>
+<td>
+TIMESTAMP
+</td>
+<td>
+4
+</td>
+<td>
+1970-01-01 00:00:01 至 2038-01-19 03:14:07
+</td>
+<td>
+YYYY-MM-DD HH:MM:SS
+</td>
+<td>
+混合日期和时间值，时间戳
+</td>
+</tr>
+</tbody>
+</table>
+<h2 id="四sql-语法dml">四、SQL 语法——DML</h2>
+<p><span class="math inline"><em>D</em><em>M</em><em>L</em></span> 全称
+<span class="math inline"><em>D</em><em>a</em><em>t</em><em>a</em> <em>M</em><em>a</em><em>n</em><em>i</em><em>p</em><em>u</em><em>l</em><em>a</em><em>t</em><em>i</em><em>o</em><em>n</em> <em>L</em><em>a</em><em>n</em><em>g</em><em>u</em><em>a</em><em>g</em><em>e</em></span>，数据操作语言，用来对数据库表中的数据进行增删改。</p>
+<ul>
+<li><p>添加数据</p>
+<ul>
+<li><p>给指定字段添加数据</p>
+<p><code>INSERT INTO 表名(字段名1, 字段名2, ...) VALUES(值1, 值2, ...);</code></p></li>
+<li><p>给全部字段添加数据</p>
+<p><code>INSERT INTO 表名 VALUE(值1, 值2, ...);</code></p></li>
+<li><p>批量添加数据</p>
+<p><code>INSERT INTO 表名(字段名1, 字段名2, ...) VALUE(值1, 值2, ...), (值1 值2, ...), (值1, 值2, ...);</code></p>
+<p><code>NSERT INTO 表名 VALUE(值1, 值2, ...), (值1, 值2, ...), (值1, 值2, ...);</code></p></li>
+</ul></li>
+<li><p>修改数据</p>
+<p><code>UPDATE 表名 SET 字段名1 = 值1, 字段名2 = 值2, ... [WHERE 条件];</code></p></li>
+<li><p>删除数据</p>
+<p><code>DELETE FROM 表名 [WHERE 条件];</code></p></li>
+</ul>
+<h2 id="五sql-语法dql">五、SQL 语法——DQL</h2>
+<p><span class="math inline"><em>D</em><em>Q</em><em>L</em></span> 全称
+<span class="math inline"><em>D</em><em>a</em><em>t</em><em>a</em> <em>Q</em><em>u</em><em>e</em><em>r</em><em>y</em> <em>L</em><em>a</em><em>n</em><em>g</em><em>u</em><em>a</em><em>g</em><em>e</em></span>，数据查询语言，用来查询数据库中表的记录。</p>
+<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">SELECT</span> [<span class="keyword">DISTINCT</span>]</span><br><span class="line">	字段<span class="number">1</span> [<span class="keyword">AS</span> 别名<span class="number">1</span>], 字段<span class="number">2</span> [<span class="keyword">AS</span> 别名<span class="number">2</span>], 字段<span class="number">3</span> [<span class="keyword">AS</span> 别名<span class="number">3</span>], ...</span><br><span class="line"><span class="keyword">FROM</span></span><br><span class="line">	表名列表</span><br><span class="line"><span class="keyword">WHERE</span></span><br><span class="line">	条件列表</span><br><span class="line"><span class="keyword">GROUP</span> <span class="keyword">BY</span></span><br><span class="line">	分组字段列表</span><br><span class="line"><span class="keyword">HAVING</span></span><br><span class="line">	分组后条件列表</span><br><span class="line"><span class="keyword">ORDER</span> <span class="keyword">BY</span></span><br><span class="line">	字段<span class="number">1</span> <span class="keyword">ASC</span><span class="operator">/</span><span class="keyword">DESC</span>, 字段<span class="number">2</span> <span class="keyword">ASC</span><span class="operator">/</span><span class="keyword">DESC</span>;</span><br><span class="line">LIMIT</span><br><span class="line">	起始索引, 查询记录数;</span><br></pre></td></tr></table></figure>
+<p><strong>补充</strong>：聚合函数</p>
+<p>统计数量 <code>count</code></p>
+<p>最大值 <code>max</code></p>
+<p>最小值 <code>min</code></p>
+<p>平均值 <code>avg</code></p>
+<p>求和 <code>sum</code></p>
+<h2 id="六sql-语法dcl">六、SQL 语法——DCL</h2>
+<p><span class="math inline"><em>D</em><em>C</em><em>L</em></span> 全称
+<span class="math inline"><em>D</em><em>a</em><em>t</em><em>a</em> <em>C</em><em>o</em><em>n</em><em>t</em><em>r</em><em>o</em><em>l</em> <em>L</em><em>a</em><em>n</em><em>g</em><em>u</em><em>a</em><em>g</em><em>e</em></span>，数据控制语言，用来创建数据库用户、控制数据库的访问权限。</p>
+<ul>
+<li><p>管理用户</p>
+<ul>
+<li><p>查询用户</p>
+<p><code>USE mysql;</code></p>
+<p><code>SELECT * FROM user;</code></p></li>
+<li><p>创建用户</p>
+<p><code>CREATE USER '用户名'@'主机名' IDENTIFIED BY '密码';</code></p></li>
+<li><p>修改用户密码</p>
+<p><code>ALTER USER '用户名'@'主机名' IDENTIFIED WITH caching_sha2_password BY '新密码';</code></p></li>
+<li><p>删除用户</p>
+<p><code>DROP USER '用户名'@'主机名';</code></p></li>
+</ul></li>
+<li><p>权限控制</p>
+<ul>
+<li><p>查询权限</p>
+<p><code>SHOW GRANTS FOR '用户名'@'主机名';</code></p></li>
+<li><p>授予权限</p>
+<p><code>GRANT 权限列表 ON 数据库名.表名 TO '用户名'@'主机名';</code></p></li>
+<li><p>撤销权限</p>
+<p><code>REVOKE 权限列表 ON 数据库名.表名 FROM '用户名'@'主机名';</code></p></li>
+</ul></li>
+</ul>
+<h2 id="七函数">七、函数</h2>
+<ol type="1">
+<li><p>字符串函数</p>
+<p>字符串拼接：<code>CONCAT(S1,S2,...,Sn)</code></p>
+<p>字符串转为小写：<code>LOWER(str)</code></p>
+<p>字符串转为大写：<code>UPPER(str)</code></p>
+<p>左填充：<code>LPAD(str,n,pad)</code></p>
+<p>右填充：<code>RPAD(str,n,pad)</code></p>
+<p>去字符串头尾空格：<code>TRIM(str)</code></p>
+<p>取子字符串：<code>SUBSTRING(str,start,len)</code></p></li>
+<li><p>数值函数</p>
+<p>向上取整：<code>CEIL(x)</code></p>
+<p>向下取整：<code>FLOOR(x)</code></p>
+<p>取模：<code>MOD(x)</code></p>
+<p>0~1随机数：<code>RAND()</code></p>
+<p>四舍五入，保留小数：<code>ROUND(x,y)</code></p></li>
+<li><p>日期函数</p>
+<p>当前日期：<code>CURDATE()</code></p>
+<p>当前时间：<code>CURTIME()</code></p>
+<p>当前日期和时间：<code>NOW()</code></p>
+<p>获取年份：<code>YEAR(date)</code></p>
+<p>获取月份：<code>MONTH(date)</code></p>
+<p>获取日期：<code>DAY(date)</code></p>
+<p>一个日期加上一个时间间隔：<code>DATE_ADD(date,INTERVAL expr type)</code></p>
+<p>两个时间之间的天数：<code>DATEDIFF(date1,date2)</code></p></li>
+<li><p>流程函数</p>
+<p><code>IF(value,t,f)</code> <span class="math inline"><em>v</em><em>a</em><em>l</em><em>u</em><em>e</em></span>
+为 <span class="math inline"><em>t</em><em>r</em><em>u</em><em>e</em></span>，返回
+<span class="math inline"><em>t</em></span>，否则返回 <span class="math inline"><em>f</em></span></p>
+<p><code>IFNULL(value1,value2)</code> <span class="math inline"><em>v</em><em>a</em><em>l</em><em>u</em><em>e</em>1</span>
+不为空输出 <span class="math inline"><em>v</em><em>a</em><em>l</em><em>u</em><em>e</em>1</span>，否则
+<span class="math inline"><em>v</em><em>a</em><em>l</em><em>u</em><em>e</em>2</span></p>
+<p><code>CASE WHEN [val1] THEN [res1] ... ELSE [dafault] END</code> 如果
+<span class="math inline"><em>v</em><em>a</em><em>l</em>1</span> 为
+<span class="math inline"><em>t</em><em>r</em><em>u</em><em>e</em></span>，返回
+<span class="math inline"><em>r</em><em>e</em><em>s</em>1</span>，……，否则返回
+<span class="math inline"><em>d</em><em>e</em><em>f</em><em>a</em><em>u</em><em>l</em><em>t</em></span>
+默认值</p>
+<p><code>CASE [expr] WHEN [val1] THEN [res1] ... ELSE [default] END</code>
+如果 <span class="math inline"><em>e</em><em>x</em><em>p</em><em>r</em></span>
+的值等于 <span class="math inline"><em>v</em><em>a</em><em>l</em>1</span>，返回 <span class="math inline"><em>r</em><em>e</em><em>s</em>1</span>，……，否则返回
+<span class="math inline"><em>d</em><em>e</em><em>f</em><em>a</em><em>u</em><em>l</em><em>t</em></span>
+默认值</p></li>
+</ol>
+<h2 id="八约束">八、约束</h2>
+<p>约束是作用于表中字段上的规则，用于限制存储在表中的数据。</p>
+<ul>
+<li>非空约束：限制该字段的数据不能为 <span class="math inline"><em>n</em><em>u</em><em>l</em><em>l</em></span>，关键字
+<code>NOT NULL</code></li>
+<li>唯一约束：保证该字段的所有数据都是唯一、不重复的，关键字
+<code>UNIQUE</code></li>
+<li>主键约束：主键是一行数据的唯一标识，要求非空且唯一，关键字
+<code>PRIMARY KEY</code>，自增关键字 <code>AUTO_INCREMENT</code></li>
+<li>默认约束：保存数据时，如果未指定该字段的值，则采用默认值，关键字
+<code>DEFAULT</code></li>
+<li>检查约束：保证字段值满足某一个条件，关键字 <code>CHECK</code></li>
+<li>外键约束：用来让两张表的数据之间建立连接，保证数据的一致性和完整性，关键字
+<code>FOREIGN KEY</code></li>
+</ul>
+<p>外键约束语法：</p>
+<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">CREATE TABLE</span> 表名(</span><br><span class="line">	字段名 数据类型,</span><br><span class="line">   	......</span><br><span class="line">    [<span class="keyword">CONSTRAINT</span>] [外键名称] <span class="keyword">FOREIGN KEY</span> (外键字段名) <span class="keyword">REFERENCES</span> 主表(主表字段名)</span><br><span class="line">);</span><br></pre></td></tr></table></figure>
+<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ALTER TABLE</span> 表名 <span class="keyword">ADD CONSTRAINT</span> 外键名称 <span class="keyword">FOREIGN KEY</span> (外键字段名) <span class="keyword">REFERENCES</span> 主表(主表字段名);</span><br></pre></td></tr></table></figure>
+<p>外键删除/更新行为：</p>
+<ul>
+<li>NO
+ACTION：当在主表中删除/更新对应记录时，首先检查该记录是否有对应外键，如果有则不允许删除/更新</li>
+<li>RESTRICT：同上</li>
+<li>CASCADE：当在主表中删除/更新对应记录时，首先检查该纪录是否有对应外键，如果有，则也删除/更新外键在子表中的记录</li>
+<li>SET
+NULL：当在主表中删除对应记录时，首先检查该记录是否有对应外键，如果有则设置子表中该外键值为
+<span class="math inline"><em>N</em><em>U</em><em>L</em><em>L</em></span>（要求子表字段可以设置为
+<span class="math inline"><em>N</em><em>U</em><em>L</em><em>L</em></span>）</li>
+<li>SET
+DEFAULT：主表有变更时，子表将外键列设置成一个默认的值（Innodb不支持）</li>
+</ul>
+<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ALTER TABLE</span> 表名 <span class="keyword">ADD CONSTRAINT</span> 外键名称 <span class="keyword">FOREIGN KEY</span> (外键字段名) <span class="keyword">REFERENCES</span> 主表(主表字段名) <span class="keyword">ON</span> <span class="keyword">UPDATE</span> 关键字 <span class="keyword">ON</span> <span class="keyword">DELETE</span> 关键字;</span><br></pre></td></tr></table></figure>
+<h2 id="九多表查询">九、多表查询</h2>
+<p>使用 <code>SELECT * from A,B</code> 查询出来的是 <span class="math inline"><em>A</em></span> 表和 <span class="math inline"><em>B</em></span> 表的笛卡尔积，需要 <span class="math inline"><em>W</em><em>H</em><em>E</em><em>R</em><em>E</em></span>
+关键字提取需要的项，去除不需要的项</p>
+<h3 id="内连接">1. 内连接</h3>
+<p>内连接查询的是两张表交集的部分</p>
+<ul>
+<li><p>隐式内连接</p>
+<p><code>SELECT 字段列表 FROM 表1,表2 WHERE 条件…;</code></p></li>
+<li><p>显式内连接</p>
+<p><code>SELECT 字段列表 FROM 表1 [INNER] JOIN 表2 ON 连接条件…;</code></p></li>
+</ul>
+<h3 id="外连接">2. 外连接</h3>
+<p>左外连接包括左表所有数据，右外连接包括右表所有数据</p>
+<ul>
+<li><p>左外连接</p>
+<p><code>SELECT 字段列表 FROM 表1 LEFT [OUTER] JOIN 表2 ON 条件…;</code></p></li>
+<li><p>右外连接</p>
+<p><code>SELECT 字段列表 FROM 表1 RIGHT [OUTER] JOIN 表2 ON 条件…;</code></p></li>
+</ul>
+<h3 id="自连接">3. 自连接</h3>
+<p>可外可内</p>
+<p><code>SELECT 字段列表 FROM 表A 别名A JOIN 表A 别名B ON 条件…;</code></p>
+<h3 id="联合查询">4. 联合查询</h3>
+<p>把查询结果合并起来</p>
+<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="keyword">SELECT</span> 字段列表 <span class="keyword">FROM</span> 表A …</span><br><span class="line"><span class="keyword">UNION</span> [<span class="keyword">ALL</span>]</span><br><span class="line"><span class="keyword">SELECT</span> 字段列表 <span class="keyword">FROM</span> 表B …;</span><br></pre></td></tr></table></figure>
+<p><code>UNION</code> 去重</p>
+<p><code>UNION ALL</code> 不去重</p>
+<h3 id="子查询">5. 子查询</h3>
+<ul>
+<li>标量子查询</li>
+<li>列子查询</li>
+<li>行子查询</li>
+<li>表子查询</li>
+</ul>
+<h2 id="十事务">十、事务</h2>
+<ul>
+<li><p>查看事务提交方式</p>
+<p><code>SELECT @@autocommit;</code></p></li>
+<li><p>设置事务提交方式（设置成不自动提交）</p>
+<p><code>SET @@autocommit = 0;</code></p></li>
+<li><p>提交事务</p>
+<p><code>COMMIT;</code></p></li>
+<li><p>回滚事务</p>
+<p><code>ROLLBACK;</code></p></li>
+<li><p>事务四大特性（ACID）</p>
+<ul>
+<li>原子性（Atomicity）：事务是不可分割的最小操作单元，要么全部成功，要么全部失败。</li>
+<li>一致性（Consistency）：事务完成时，必须使所有的数据都保持一致状态。</li>
+<li>隔离性（Isolation）：数据库系统提供的隔离机制，保证事务在不受外部并发操作影响的独立环境下运行。</li>
+<li>持久性（Durability）：事务一旦提交或回滚，它对数据库中的数据的改变就是永久的。</li>
+</ul></li>
+<li><p>并发事务问题</p>
+<ul>
+<li>脏读：一个事务读到另外一个事务还没有提交的数据。</li>
+<li>不可重复读：一个事务先后读取同一条记录，但两次读取的数据不同。</li>
+<li>幻读：一个事务按照条件查询数据时，没有对应的数据行，但是在插入数据时，又发现这行数据已经存在。</li>
+</ul></li>
+<li><p>事务隔离级别</p>
+<ul>
+<li><p>Read uncommitted：三个并发事务问题都会出现</p></li>
+<li><p>Read committed：解决了脏读，没有解决不可重复读和幻读</p></li>
+<li><p>Repeatable
+Read(默认)：解决了脏读和不可重复读，没有解决幻读</p></li>
+<li><p>Serializable：三个问题都解决了</p></li>
+<li><p>查看事务隔离级别</p>
+<p><code>SELECT @@TRANSACTION_ISOLATION;</code></p></li>
+<li><p>设置事务隔离级别（<code>SESSION</code>
+只管当前会话，<code>GLOBAL</code> 管全局）</p>
+<p><code>SET [SESSION|GLOBAL] TRANSACTION ISOLATION LEVEL {READ UNCOMMITTED|READ COMMITTED|REPEATABLE READ|SERIALIZABLE};</code></p></li>
+</ul></li>
+</ul>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/Databases/" class="tag">#Databases</a><a href="/tags/MySQL/" class="tag">#MySQL</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2024/12/04/Mysql-learning-2/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">MySQL 学习笔记进阶篇</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2023/12/24/modeling-prework/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">数学建模——数据预处理</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>

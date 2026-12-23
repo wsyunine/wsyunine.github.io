@@ -1,0 +1,186 @@
+/* Apple Spotlight Cmd+K Glass Search Modal */
+
+.spotlight-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 12vh 16px 24px;
+    background: rgba(15, 23, 42, 0.28);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+body[data-current-color-scheme="dark"] .spotlight-overlay {
+    background: rgba(0, 0, 0, 0.52);
+}
+
+.spotlight-overlay.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.spotlight-panel {
+    width: min(640px, 100%);
+    max-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 22px;
+    background: var(--glass-bg-strong);
+    -webkit-backdrop-filter: blur(32px) saturate(190%);
+    backdrop-filter: blur(32px) saturate(190%);
+    border: 1px solid var(--glass-border-outer);
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.28), var(--glass-inset);
+    overflow: hidden;
+    transform: translateY(-10px) scale(0.97);
+    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.spotlight-overlay.is-open .spotlight-panel {
+    transform: translateY(0) scale(1);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .spotlight-panel {
+        background: var(--glass-bg-solid);
+    }
+}
+
+.spotlight-input-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.spotlight-input-row .ui-icon {
+    color: var(--grey);
+}
+
+#spotlight-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 17px;
+    font-family: inherit;
+    color: var(--card-title);
+}
+
+#spotlight-input::placeholder {
+    color: var(--grey);
+}
+
+.spotlight-esc-btn {
+    padding: 4px 9px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--surface-subtle);
+    color: var(--grey);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.spotlight-results {
+    overflow-y: auto;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-height: calc(70vh - 104px);
+}
+
+.spotlight-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 11px 14px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--card-title);
+    transition: background-color 0.14s ease;
+}
+
+.spotlight-item:hover,
+.spotlight-item.is-selected {
+    background: var(--surface-subtle-hover);
+    text-decoration: none;
+}
+
+.spotlight-item-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.spotlight-item-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--card-title);
+}
+
+.spotlight-item-cat {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: var(--radius-pill);
+    background: var(--surface-subtle);
+    color: var(--link);
+    flex-shrink: 0;
+}
+
+.spotlight-item-snippet {
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--grey);
+}
+
+.spotlight-item mark {
+    background: rgba(99, 102, 241, 0.22);
+    color: inherit;
+    padding: 0 2px;
+    border-radius: 4px;
+}
+
+.spotlight-empty {
+    padding: 36px 16px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--grey);
+}
+
+.spotlight-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 18px;
+    border-top: 1px solid var(--border-color);
+    font-size: 12px;
+    color: var(--grey);
+}
+
+.spotlight-hints {
+    display: flex;
+    gap: 12px;
+}
+
+.spotlight-hints kbd {
+    font-family: inherit;
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    background: var(--surface-subtle);
+    margin-right: 3px;
+}

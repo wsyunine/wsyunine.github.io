@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>问问编译原理 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="问问编译原理 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2025/02/24/compiler-QA/index.html" />
+  
+  <meta property="og:image" content="/images/question.jpeg" />
+  
+  <meta property="og:article:published_time" content="2025-02-24T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">7798</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 23 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2025-02-24</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E9%97%AE%E7%AD%94/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 问答</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/">#编译原理</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/问答/">问答</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>February</span>
+                    <span>24,</span>
+                    <span>2025</span>
+                    
+                </div>
+                
+
+                <h1 class="title">问问编译原理</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <h2 id="lesson-1">Lesson 1</h2>
+<ol type="1">
+<li><p>Q：JIT 和 AOT 有什么区别？</p>
+<p>A：JIT（即时编译，Just-In-Time
+Compilation）和AOT（预编译，Ahead-Of-Time
+Compilation）是两种常见的编译方式，它们的主要区别在于编译的时间和方式：</p>
+<p>​ 1. <strong>JIT（即时编译）</strong>：</p>
+<p>​ • <strong>编译时间</strong>：在程序运行时进行编译。JIT
+编译器会将代码从中间表示（通常是字节码或中间语言）编译成机器代码，并在运行时加载到内存中执行。</p>
+<p>​ • <strong>优势</strong>：由于编译发生在运行时，JIT
+编译器能够根据当前环境和输入的实际情况进行优化，因此可能会生成更加高效的机器代码。</p>
+<p>​ •
+<strong>缺点</strong>：运行时需要额外的编译开销，启动时间较长，因为需要等到代码被编译后才能执行。</p>
+<p>​ 2. <strong>AOT（预编译）</strong>：</p>
+<p>​ • <strong>编译时间</strong>：在程序运行之前进行编译。AOT
+编译器将源代码或中间表示编译成机器代码，并将其保存为可执行文件。执行时不再需要额外的编译步骤。</p>
+<p>​ •
+<strong>优势</strong>：启动速度快，因为代码已经编译成机器代码，无需在运行时再进行编译。适用于需要快速启动的场景（如移动应用、嵌入式设备等）。</p>
+<p>​ • <strong>缺点</strong>：不能像 JIT
+那样根据运行时情况进行优化，可能导致生成的代码不如 JIT
+编译的代码高效。</p>
+<p><strong>总结</strong>：</p>
+<p>​ • JIT
+编译是“运行时编译”，它可以动态优化代码，适用于需要高效运行和灵活性的场景。</p>
+<p>​ • AOT
+编译是“预编译”，它生成完全编译好的机器代码，适用于对启动速度和部署有较高要求的场景。</p>
+<p>两者有时也会结合使用，比如在某些环境中先进行 AOT 编译，再在运行时使用
+JIT 编译来进一步优化性能。</p></li>
+<li><p>Q：两种编译方式的过程是怎么样的？</p>
+<p>A：当然可以！下面我将详细介绍 JIT（即时编译）和
+AOT（预编译）的具体编译过程，帮助你更好地理解它们的工作原理。</p>
+<p><strong>1. JIT（即时编译）编译过程</strong></p>
+<p>JIT
+编译器在程序运行时动态地将中间代码（如字节码或中间语言）转换为机器码（即目标平台可以直接执行的代码）。这一过程通常分为以下几个步骤：</p>
+<p><strong>步骤 1：程序加载</strong></p>
+<p>​ •
+<strong>源代码编写</strong>：首先，开发者编写源代码，通常使用高级编程语言（如
+Java、C#、Python 等）。</p>
+<p>​ •
+<strong>编译为中间代码</strong>：程序源代码被编译成中间代码（字节码或类似的中间语言）。例如，Java
+代码编译成字节码（.class 文件），C# 代码编译成中间语言（CIL）。</p>
+<p><strong>步骤 2：加载中间代码</strong></p>
+<p>​ • <strong>加载字节码</strong>：在程序启动时，JIT
+编译器会加载这些中间代码，通常是 .class 或 .dll 文件。</p>
+<p>​ • <strong>解释执行</strong>：在初始阶段，虚拟机（如 JVM 或 .NET
+CLR）会通过解释器解释执行字节码。这种方式较慢，因为每条指令都需要逐条解释。</p>
+<p><strong>步骤 3：JIT 编译</strong></p>
+<p>​ •
+<strong>发现热点代码</strong>：虚拟机会在运行时分析程序，识别出频繁执行的代码路径（热点代码）。这些代码通常是程序性能瓶颈的所在。</p>
+<p>​ • <strong>动态编译</strong>：对于热点代码，JIT
+编译器会将其即时编译成机器码，并缓存这些编译结果。这样下次再执行时，就可以直接使用机器码，而不需要再进行解释或编译。</p>
+<p><strong>步骤 4：优化</strong></p>
+<p>​ • <strong>运行时优化</strong>：JIT
+编译器可以根据实际执行情况进行优化。例如，可以通过收集的运行时数据来优化循环展开、内联函数等。</p>
+<p>​ • <strong>即时反馈</strong>：由于编译发生在运行时，JIT
+可以在整个执行过程中调整优化策略，使得最终的机器码更加高效。</p>
+<p><strong>步骤 5：执行机器码</strong></p>
+<p>​ • <strong>直接执行机器码</strong>：编译后的机器码会直接在 CPU
+上执行，不需要虚拟机的中介。</p>
+<p><strong>优缺点</strong>：</p>
+<p>​ • <strong>优点</strong>：JIT
+可以利用运行时的信息对代码进行优化，通常可以生成更高效的机器码。</p>
+<p>​ •
+<strong>缺点</strong>：程序启动时可能会有额外的延迟（需要时间进行字节码加载和初始编译），以及在运行时还会有编译开销。</p>
+<p><strong>2. AOT（预编译）编译过程</strong></p>
+<p>与 JIT 不同，AOT
+编译是在程序运行之前将源代码或中间代码完全编译成机器码，因此没有运行时编译的开销。AOT
+编译过程通常分为以下几个步骤：</p>
+<p><strong>步骤 1：源代码编写</strong></p>
+<p>​ • <strong>开发源代码</strong>：与 JIT
+编译一样，首先开发者编写源代码，使用高级编程语言（如 C、C++、Go
+等）。</p>
+<p><strong>步骤 2：AOT 编译</strong></p>
+<p>​ • <strong>编译为机器码</strong>：AOT
+编译器将源代码直接编译成目标机器的机器码。编译器会生成一个完全独立的可执行文件，包含了所有需要的机器码和库依赖。</p>
+<p>​ • <strong>没有中间代码</strong>：在 AOT
+编译过程中，不会生成中间代码（如字节码）。相反，所有的代码直接编译成目标平台可以直接运行的机器码。</p>
+<p><strong>步骤 3：优化</strong></p>
+<p>​ • <strong>静态优化</strong>：AOT
+编译器在编译时就进行优化。这些优化可能包括：</p>
+<p>​ •
+<strong>内联函数</strong>：将小的函数调用直接插入调用处，以减少函数调用开销。</p>
+<p>​ •
+<strong>循环优化</strong>：通过循环展开、常量折叠等技术优化代码。</p>
+<p>​ • <strong>死代码消除</strong>：删除在程序中永远不会执行的代码。</p>
+<p>​ • <strong>内存布局优化</strong>：调整内存布局，以提高缓存效率。</p>
+<p>这些优化通常是静态的，基于编译时的静态分析，无法利用运行时的动态信息。</p>
+<p><strong>步骤 4：生成可执行文件</strong></p>
+<p>​ • <strong>生成可执行文件</strong>：AOT
+编译后的程序直接变成了一个可执行文件，可以直接在目标机器上运行，而不需要任何虚拟机或解释器。比如，C
+或 C++ 程序经过编译后，生成的是 .exe 或其他平台特定的二进制文件。</p>
+<p><strong>步骤 5：执行程序</strong></p>
+<p>​ •
+<strong>直接执行机器码</strong>：程序被直接加载到内存中并执行，启动非常快速，因为已经是可执行文件，不需要再进行任何编译或解释。</p>
+<p><strong>优缺点</strong>：</p>
+<p>​ •
+<strong>优点</strong>：程序启动速度非常快，因为代码已经预编译成机器码；无需在运行时进行编译。</p>
+<p>​ •
+<strong>缺点</strong>：不能根据运行时的动态数据进行优化，因此可能无法生成和
+JIT 一样高效的机器码；而且生成的机器码只能在特定平台上运行。</p>
+<p><strong>比较 JIT 和 AOT 编译</strong></p>
+<table>
+<colgroup>
+<col style="width: 15%">
+<col style="width: 43%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr>
+<th><strong>特性</strong></th>
+<th><strong>JIT 编译</strong></th>
+<th><strong>AOT 编译</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>编译时间</strong></td>
+<td>运行时编译，动态编译</td>
+<td>编译时完成，提前编译成机器码</td>
+</tr>
+<tr>
+<td><strong>优化方式</strong></td>
+<td>运行时优化，依赖实际执行数据</td>
+<td>静态优化，依赖编译时的代码分析</td>
+</tr>
+<tr>
+<td><strong>启动速度</strong></td>
+<td>较慢，需要加载和初次编译</td>
+<td>很快，不需要在运行时编译</td>
+</tr>
+<tr>
+<td><strong>执行效率</strong></td>
+<td>可能非常高效，依赖运行时信息</td>
+<td>较为固定，无法进行运行时动态优化</td>
+</tr>
+<tr>
+<td><strong>内存开销</strong></td>
+<td>运行时编译占用内存较大，可能缓存机器码</td>
+<td>不需要运行时编译，内存开销较小</td>
+</tr>
+<tr>
+<td><strong>平台依赖性</strong></td>
+<td>一般依赖于虚拟机或解释器（如 JVM）</td>
+<td>生成平台特定的机器码，平台依赖性较强</td>
+</tr>
+</tbody>
+</table>
+<p><strong>综合使用：JIT 和 AOT 混合</strong></p>
+<p>有些现代系统会结合 JIT 和 AOT 编译的优点。例如，<strong>.NET
+Core</strong> 和 <strong>Android</strong> 都使用了 AOT 和 JIT
+混合的方法：</p>
+<p>​ • <strong>AOT</strong> 编译用于提前生成代码，以加速启动时间。</p>
+<p>​ • <strong>JIT</strong>
+编译用于对运行时的代码进行优化，提升长时间运行后的性能。</p>
+<p>这种方式试图在性能和启动速度之间找到平衡，适应不同的使用场景。</p></li>
+<li><p>Q：使用 AOT 编译方式的语言可不可以称为编译型程序语言？</p>
+<p>A：使用 AOT（Ahead-Of-Time）编译方式的语言可以被称为
+<strong>编译型语言</strong>，但这个说法并不完全准确或全面，尤其是考虑到编译型语言的定义和不同的编译方式。</p>
+<p><strong>1. 编译型语言的传统定义</strong></p>
+<p>传统上，<strong>编译型语言</strong>指的是那些在程序运行前通过编译器将源代码转换为机器代码的语言。编译完成后，程序就可以直接在目标平台上执行，而不依赖于虚拟机或解释器。例如，<strong>C</strong>、<strong>C++</strong>、<strong>Rust</strong>
+等语言通常被视为编译型语言，因为它们的源代码会被编译成平台特定的机器码，然后直接执行。</p>
+<p><strong>2. AOT 编译与编译型语言</strong></p>
+<p>AOT
+编译是编译过程的一种方式，指的是将源代码提前编译为目标平台的机器码，而不是在运行时进行编译（如
+JIT 编译）。使用 AOT
+编译的语言或程序也可以称为<strong>编译型程序语言</strong>，因为在运行之前，代码就已经被编译成机器码或中间代码，执行时不再需要依赖解释或虚拟机。</p>
+<p>例如：</p>
+<p>​ • <strong>Go 语言</strong>：Go
+编译器将源代码直接编译成机器码，完全不依赖运行时解释或虚拟机，符合传统的编译型语言标准。</p>
+<p>​ • <strong>Swift</strong>：Swift 在 iOS 或 macOS 上开发时，通常使用
+AOT 编译方式，生成直接可以执行的机器码，也可视为编译型语言。</p>
+<p>​ • <strong>Rust</strong>：Rust
+程序直接编译为机器码，不需要运行时环境，因此它是典型的编译型语言。</p>
+<p><strong>3. 与解释型语言的对比</strong></p>
+<p>与编译型语言不同，<strong>解释型语言</strong>是指在执行过程中，源代码通过解释器逐行解释执行，而不是提前编译为机器码。例如：</p>
+<p>​ • <strong>Python</strong>：Python 程序需要通过 Python
+解释器逐行解释执行，并且没有生成传统的机器码。</p>
+<p>​ • <strong>JavaScript</strong>：JavaScript 程序通常由浏览器或 Node.js
+环境中的解释器执行，尽管也有像 V8 引擎的 JIT
+编译，但它仍然被认为是解释型语言。</p>
+<p><strong>4. 混合型语言</strong></p>
+<p>有些语言结合了编译和解释的特点，既可以使用 AOT 编译，也可以使用 JIT
+编译。这些语言可能被称为 <strong>混合型语言</strong>，例如：</p>
+<p>​ • <strong>Java</strong>：Java
+程序源代码会先被编译成字节码（中间代码），然后在 JVM
+上运行时，字节码会通过 JIT 编译成机器码，虽然可以使用 AOT 编译（比如
+GraalVM 提供的 AOT 编译器），但 Java 程序通常还是通过虚拟机和 JIT
+编译运行。</p>
+<p>​ • <strong>C#</strong>：C# 也可以先通过 AOT
+编译成机器码，或者在运行时由 CLR（公共语言运行时）进行 JIT 编译。</p>
+<p><strong>5. 总结</strong></p>
+<p>​ • 使用 <strong>AOT 编译</strong>
+的语言可以被称为<strong>编译型语言</strong>，因为它们将源代码直接编译为机器码，无需在运行时依赖解释器或虚拟机。</p>
+<p>​ •
+然而，<strong>编译型语言</strong>这一术语通常更广泛地指代所有通过编译器将源代码编译为机器码或中间代码的语言。即使是结合了
+AOT 和 JIT 编译的语言（如
+Java、C#）也可以被视为编译型语言，尽管它们采用了不同的编译方式。</p></li>
+<li><p>Q：ART use mixed-mod 是什么意思？</p>
+<p>A：ART（Android Runtime）是 Android
+系统中的应用程序运行时环境，它负责执行 Android 应用程序的代码。ART
+引入了<strong>混合模式（Mixed-Mode）</strong>，这是 ART
+在处理应用程序代码时的一种编译方式，结合了 AOT（Ahead-Of-Time 编译）和
+JIT（Just-In-Time 编译）两种编译策略。</p>
+<p><strong>ART 的混合模式（Mixed-Mode）简介</strong></p>
+<p>ART 的混合模式是将 <strong>AOT 编译</strong> 和 <strong>JIT
+编译</strong>
+两者结合使用，目的是平衡启动速度、内存占用和运行时性能。具体来说，ART
+在不同的情况下选择使用 AOT 或 JIT，以提供最佳的性能和响应速度。</p>
+<p><strong>1. AOT 编译</strong></p>
+<p>在 ART 中，AOT 编译会在应用安装时将应用的 <strong>字节码</strong>（如
+.dex 文件）提前编译成机器码。这样做的目的是：</p>
+<p>​ •
+提供更快的应用启动时间，因为机器码已经提前生成，不需要在首次运行时编译。</p>
+<p>​ • 减少了运行时的编译开销，提升了长时间运行应用的性能。</p>
+<p>AOT 编译的主要目标是提高应用程序启动时的速度和减少 JIT
+编译的运行时开销。</p>
+<p><strong>2. JIT 编译</strong></p>
+<p>JIT 编译发生在应用程序的运行时，它会将应用程序的字节码（如 .dex
+文件）根据实际执行情况编译为机器码。JIT 编译的特点是：</p>
+<p>​ • <strong>动态优化</strong>：JIT
+编译可以根据实际执行的路径（即热点代码）进行优化。它会在应用程序运行时动态地将热点代码转换为机器码，从而提高性能。</p>
+<p>​ • <strong>灵活性</strong>：JIT
+编译允许根据不同的设备、环境和应用的具体使用情况进行优化，使得代码更高效。</p>
+<p><strong>3. 混合模式（Mixed-Mode）</strong></p>
+<p>在 ART 中，混合模式意味着：</p>
+<p>​ • <strong>AOT</strong>
+编译用于在应用安装时提前编译代码，以提高启动速度。</p>
+<p>​ • <strong>JIT</strong>
+编译用于运行时动态优化和进一步提升性能，特别是针对一些运行时未能通过 AOT
+编译的代码。</p>
+<p>这种混合使用的策略可以在尽量减少启动时间的同时，还能通过 JIT
+编译优化长时间运行的代码，从而平衡了性能和内存使用。</p>
+<p><strong>为什么使用混合模式？</strong></p>
+<p>ART 的混合模式有几个明显的优点：</p>
+<p>​ • <strong>快速启动</strong>：通过 AOT
+编译，应用程序启动时就能直接执行机器码，而无需进行运行时的编译，这大大缩短了启动时间。</p>
+<p>​ • <strong>运行时优化</strong>：JIT
+编译可以根据实际的使用场景进行动态优化，针对一些热代码（频繁执行的部分）进行优化，提高了运行时的效率。</p>
+<p>​ • <strong>节省内存</strong>：由于在 AOT
+编译阶段已经生成了机器码，所以在运行时不需要进行大量的 JIT
+编译和内存分配，从而节省了内存开销。</p>
+<p><strong>举个例子：</strong></p>
+<p>在 Android 7.0（Nougat）之前，Dalvik 虚拟机（Android
+原来的运行时环境）依赖于 JIT
+编译来将字节码编译成机器码。这样做在启动时比较慢，而且应用程序的性能依赖于
+JIT 编译的速度。</p>
+<p>但是在 Android 5.0（Lollipop）之后，ART 被引入并提供了 AOT 编译。ART
+会在应用安装时提前将应用的字节码编译成机器码，从而提供更快的启动时间和更好的性能。但是，混合模式让
+ART 在后续运行时依然能够利用 JIT
+编译来优化运行时性能，特别是对于一些之前没有 AOT 编译过的代码部分。</p>
+<p><strong>总结</strong></p>
+<p><strong>ART 的混合模式（Mixed-Mode）</strong>结合了 AOT 和 JIT
+编译的优点，在应用程序的安装阶段使用 AOT
+提前编译代码，以提供更快的启动速度；在应用程序运行时，使用 JIT
+编译对热点代码进行动态优化，从而提供更好的运行时性能。这种策略平衡了启动速度、内存使用和性能优化，是
+ART 在 Android 上实现高效运行的关键之一。</p></li>
+<li><p>Q：UNCOL 是什么？</p>
+<p>A：<strong>UNCOL</strong>（Universal Intermediate Code
+Language，通用中间代码语言）是一种早期的中间表示语言，设计目的是作为不同编程语言之间的中间层，帮助不同的编译器和硬件平台之间进行语言的转换。它是一种抽象的代码表示形式，用于程序的转换和优化，通常出现在一些早期的编译器研究中。</p>
+<p><strong>UNCOL 的背景和目的</strong></p>
+<p>在计算机科学的历史上，<strong>UNCOL</strong>
+的出现是为了应对编译器的多样性和硬件平台的差异。早期的编译器通常是针对某一种特定的硬件和操作系统进行优化的，这使得将程序从一种语言转换到另一种语言，或者从一种平台移植到另一种平台，变得非常困难。</p>
+<p><strong>UNCOL</strong>
+作为一种中间代码语言，试图解决这个问题。它的设计目标是将程序源代码通过编译转换成一个中立的代码表示，这个表示不依赖于特定的硬件平台。然后，针对不同的机器架构，可以使用特定的编译器将
+<strong>UNCOL</strong>
+转换为机器代码。这样，程序可以更加容易地跨平台移植，并且编译过程中的某些步骤可以得到共享。</p>
+<p><strong>UNCOL 的特点和作用</strong></p>
+<p>​ 1. <strong>中立性</strong>：</p>
+<p>UNCOL
+是一种与特定机器体系结构无关的语言，它并不依赖于任何特定的硬件或操作系统。这使得它可以作为不同编程语言之间的转换工具。</p>
+<p>​ 2. <strong>中间代码</strong>：</p>
+<p>在传统的编译过程中，编译器将源代码（如 C、Fortran）编译成中间代码（如
+UNCOL），然后再将其转化为目标机器代码。UNCOL
+作为这种中间代码语言，充当了语言和硬件平台之间的桥梁。</p>
+<p>​ 3. <strong>编译器的优化和移植</strong>：</p>
+<p>使用
+UNCOL，编译器不再需要针对每种硬件平台都进行特定的优化。相反，优化可以在
+UNCOL
+上进行一次，然后通过针对不同平台的代码生成器将其转换为最终的机器代码。这种方法提高了编译器的可移植性和复用性。</p>
+<p>​ 4. <strong>抽象程度</strong>：</p>
+<p>UNCOL
+语言的设计是相对高级的，它不直接映射到机器指令上，而是提供一个足够抽象的表示，能够支持多种不同的机器架构。这种抽象帮助了不同平台之间的兼容性。</p>
+<p><strong>UNCOL 的历史背景</strong></p>
+<p>​ • <strong>UNIX 和 C 语言</strong>：</p>
+<p>在 1960s 到 1970s 年代，随着 <strong>UNIX 操作系统</strong>
+的发展，编程语言和操作系统的多样性增加，<strong>移植性</strong>
+成为一个重要问题。UC Berkeley 的 <strong>Ken Thompson</strong> 和
+<strong>Dennis Ritchie</strong> 在开发 C
+语言时，考虑到语言移植的需求，探索了通过 <strong>UNCOL</strong>
+等中间语言来简化跨平台编译的可能性。</p>
+<p>​ • <strong>编译器的多样性问题</strong>：</p>
+<p>在当时，编译器通常针对特定的硬件架构进行了优化和编写，这使得移植程序到不同硬件平台上变得非常困难。通过引入像
+UNCOL
+这样的中间代码，编译过程变得更加灵活和通用，从而简化了跨平台开发。</p>
+<p><strong>UNCOL 的局限性和影响</strong></p>
+<p>尽管 UNCOL
+在理论上提供了跨平台的优势，但它并没有在实践中获得广泛应用。以下是一些原因：</p>
+<p>​ 1. <strong>效率问题</strong>：</p>
+<p>使用 UNCOL
+作为中间语言，尽管它提供了平台无关的抽象，但它也可能引入一些效率问题。特别是在早期硬件资源有限的时代，额外的中间代码转换会增加编译时间和运行时开销。</p>
+<p>​ 2. <strong>替代方案的出现</strong>：</p>
+<p>随着计算机科学和编译技术的发展，其他更为有效的中间语言和优化技术（如
+<strong>LLVM</strong>）逐渐取代了 UNCOL。LLVM
+提供了更高效的中间表示和更好的优化机制，并且能够支持多种平台。</p>
+<p>​ 3. <strong>标准化和工具的发展</strong>：</p>
+<p>随着 <strong>Java 字节码</strong>、<strong>LLVM IR</strong>
+和其他现代中间语言的出现，编译器的可移植性和优化变得更加成熟和高效。这些新的技术在移植性、性能和工具支持方面，远远超越了
+UNCOL。</p>
+<p><strong>总结</strong></p>
+<p><strong>UNCOL</strong>
+是一种早期的中间代码语言，旨在解决编译器和硬件平台之间的差异，促进程序的跨平台移植。虽然它在历史上对编译器理论和技术的发展产生了影响，但由于效率问题和后续技术的进步，UNCOL
+已经逐渐被更现代的技术所替代，如 LLVM 和 Java 字节码等。</p>
+<p>尽管如此，UNCOL
+的设计理念——中间代码和平台无关的抽象——为后来的编译技术提供了有价值的启示，尤其是在可移植性和编译器优化方面。</p></li>
+<li><p>Q：LLVM 是什么？</p>
+<p>A：<strong>LLVM</strong>（Low Level Virtual
+Machine）是一个开源的编译器框架，最初由 <strong>Chris Lattner</strong>
+和其他研究人员在 2000
+年代初开发。它的设计目标是提供一个优化的、模块化的编译器工具链，可以用于生成高效的机器代码。LLVM
+的核心部分并不依赖于特定的源语言或目标架构，而是通过使用一个抽象的中间表示（IR）来支持各种编程语言和硬件平台。</p>
+<p><strong>LLVM 的关键特性</strong></p>
+<p>​ 1. <strong>中间表示（Intermediate Representation,
+IR）</strong>：</p>
+<p>​ • LLVM 的一个核心概念是
+<strong>中间表示（IR）</strong>，它是一种介于源代码和目标机器码之间的抽象表示。LLVM
+IR
+既具有机器级别的细节，也具有足够的高级抽象，便于进行优化和生成目标代码。</p>
+<p>​ • LLVM IR 可以是 <strong>位级表示</strong>（bitcode）或
+<strong>文本表示</strong>（文本
+IR），并且与平台无关，意味着同一个程序可以在不同平台上通过 LLVM IR
+进行优化和编译。</p>
+<p>​ 2. <strong>优化</strong>：</p>
+<p>​ • LLVM 提供了多种 <strong>优化</strong> 技术，可以在编译过程中对 IR
+进行广泛的优化。这些优化包括常量折叠、死代码消除、循环优化等。LLVM
+允许开发者对不同的优化层次和阶段进行定制和扩展。</p>
+<p>​ • 这些优化不仅限于源代码的编译过程，还可以通过 <strong>运行时
+JIT（Just-In-Time）编译</strong> 实现。</p>
+<p>​ 3. <strong>跨平台支持</strong>：</p>
+<p>​ • LLVM 的设计使其具有很强的
+<strong>跨平台能力</strong>。开发者可以编写一个编译器前端（例如，针对某个语言的解析器），然后利用
+LLVM 的后端将 IR 编译成多种目标平台的机器码。</p>
+<p>​ • 支持的目标架构包括
+<strong>x86</strong>、<strong>ARM</strong>、<strong>MIPS</strong>、<strong>PowerPC</strong>
+等，甚至包括一些非传统平台，如 WebAssembly 和 CUDA。</p>
+<p>​ 4. <strong>编译器后端</strong>：</p>
+<p>​ • LLVM 提供了一个
+<strong>后端</strong>，将中间表示（IR）转化为目标平台的机器代码。LLVM
+的后端支持多种硬件架构，能够生成高效的目标代码。</p>
+<p>​ • 在编译过程中，LLVM
+后端会根据目标平台的特点进行代码生成、寄存器分配、指令选择等操作。</p>
+<p>​ 5. <strong>模块化和可扩展性</strong>：</p>
+<p>​ • LLVM
+是一个模块化的框架，允许开发者根据需求定制和扩展。编译器前端（如解析器）和后端（如目标代码生成）可以独立工作，并且各个模块可以根据需求进行优化和替换。</p>
+<p>​ • 例如，LLVM 的 <strong>Clang</strong> 前端就是一个非常流行的
+C/C++/Objective-C 编译器，它使用 LLVM 来进行优化和代码生成。</p>
+<p>​ 6. <strong>支持多种编程语言</strong>：</p>
+<p>​ • 虽然 LLVM
+的目标是优化和生成机器代码，但它并不限于某一种编程语言。通过不同的前端，LLVM
+支持多种编程语言，包括 C、C++、Rust、Swift、Fortran、Objective-C
+等。</p>
+<p>​ • 开发者可以为任何语言编写前端，将其源代码编译成 LLVM IR，然后利用
+LLVM 后端生成目标机器代码。</p>
+<p>​ 7. <strong>JIT 编译</strong>：</p>
+<p>​ • LLVM 支持 <strong>即时编译（JIT）</strong>，即在程序运行时将 IR
+转换为机器码。JIT 编译可以大大提高动态语言的执行效率，例如
+<strong>Python</strong>、<strong>Ruby</strong> 或
+<strong>JavaScript</strong> 在某些情况下可以通过 LLVM 的 JIT
+编译器加速执行。</p>
+<p>​ • 这使得 LLVM 不仅限于静态编译，也可以处理需要运行时编译的应用。</p>
+<p><strong>LLVM 的组成部分</strong></p>
+<p>​ 1. <strong>LLVM Core</strong>：</p>
+<p>​ • LLVM 的核心库包括优化和代码生成的基础设施。这部分包括对 IR
+的支持、优化器、目标代码生成器等。</p>
+<p>​ 2. <strong>前端</strong>：</p>
+<p>​ • 前端是负责将源代码（如 C/C++、Swift、Rust 等）转换为中间表示（LLVM
+IR）的部分。流行的前端包括
+<strong>Clang</strong>（C/C++）、<strong>Swift</strong>
+编译器、<strong>Rustc</strong> 等。</p>
+<p>​ 3. <strong>后端</strong>：</p>
+<p>​ • 后端负责将 IR 转换为目标机器代码，并进行目标架构相关的优化。LLVM
+的后端支持多种架构，能够生成适用于不同硬件的代码。</p>
+<p>​ 4. <strong>优化器</strong>：</p>
+<p>​ • LLVM 内建了多个优化阶段，用于在编译过程中对 IR
+进行优化。优化可以是局部的，也可以是全局的，包括如死代码消除、常量折叠、循环优化等。</p>
+<p>​ 5. <strong>工具和库</strong>：</p>
+<p>​ • LLVM 提供了大量的工具和库，如
+<strong>llvm-gcc</strong>、<strong>llc</strong>（LLVM
+代码生成器）、<strong>opt</strong>（LLVM
+优化器）等。开发者可以利用这些工具来构建自己的编译器或进行 IR 操作。</p>
+<p><strong>LLVM 的应用领域</strong></p>
+<p>​ 1. <strong>编译器开发</strong>：</p>
+<p>​ • LLVM
+本身就是一个强大的编译器框架，广泛用于开发新的编程语言的编译器。</p>
+<p>​ • 比如，<strong>Rust</strong> 编译器 <strong>rustc</strong> 就是基于
+LLVM 的，利用 LLVM 强大的优化和代码生成能力。</p>
+<p>​ 2. <strong>优化</strong>：</p>
+<p>​ • LLVM 提供了强大的 <strong>代码优化</strong>
+功能，能够在程序编译时进行多层次、多阶段的优化，生成高效的目标代码。</p>
+<p>​ 3. <strong>跨平台移植</strong>：</p>
+<p>​ • 利用
+LLVM，开发者可以为多种目标平台生成机器代码，使得编写跨平台应用变得更加容易。</p>
+<p>​ • <strong>Clang</strong> 等前端可以将 C/C++ 等语言编译成 LLVM
+IR，再通过 LLVM 后端生成不同平台的机器代码。</p>
+<p>​ 4. <strong>JIT 编译与动态语言</strong>：</p>
+<p>​ • 利用 LLVM 的 JIT 编译器，动态语言（如
+Python、Ruby、JavaScript）可以获得近似静态语言的性能提升，尤其是在需要频繁执行的代码段上。</p>
+<p>​ 5. <strong>图形学与 GPU 编程</strong>：</p>
+<p>​ • LLVM 还被用于图形学和 GPU 编程（如支持 CUDA 和 OpenCL），通过 LLVM
+中的 GPU 代码生成器将高效代码部署到图形硬件。</p>
+<p><strong>总结</strong></p>
+<p><strong>LLVM</strong>
+是一个强大而灵活的编译器框架，它通过提供中间表示（IR）和跨平台支持，简化了编译器的开发，并大大提高了代码的优化效率。通过其高度模块化的设计，LLVM
+可以支持多种语言和硬件平台，广泛应用于编译器开发、程序优化、JIT
+编译以及跨平台应用程序的构建。它不仅适用于静态编译，还能够通过 JIT
+编译提高动态语言的执行效率，是现代编译器技术和编程语言开发的重要工具之一。</p></li>
+</ol>
+<h2 id="lesson-2">Lesson 2</h2>
+<ol type="1">
+<li><p>Q：Lexemes 和 Tokens 有什么关联？</p>
+<p>A：在语言学和编程语言的处理中，<strong>lexemes</strong> 和
+<strong>tokens</strong> 是两个密切相关的概念，但它们有所不同。</p>
+<p><strong>1. Lexemes（词素）</strong></p>
+<p>Lexeme
+是源代码或文本中的<strong>最小的语义单元</strong>。它是一个抽象的概念，代表一个<strong>词汇项</strong>或<strong>基本单元</strong>。它不考虑具体的表现形式，只关心它的语义。例如，在编程语言中，“if”可以是一个
+lexeme，表示条件语句。</p>
+<p><strong>2. Tokens（符号）</strong></p>
+<p>Token 是对 lexeme
+的<strong>具体实例化</strong>，它是通过词法分析（lexical
+analysis）从源代码中提取的实际“符号”或者“标记”。一个 token 是 lexeme
+的一个实际实现，在源代码中的<strong>具体表示</strong>。</p>
+<p><strong>关联与区别：</strong></p>
+<p>​ • <strong>关联</strong>：每个 token 代表一个
+lexeme。在词法分析过程中，源代码中的字符被分解成多个 token，每个 token
+对应一个 lexeme 的某个实例。</p>
+<p>​ • <strong>区别</strong>：lexeme 是语言中的抽象概念，而 token
+是具体的、可以直接从源代码中提取的符号或标记。例如，x = 10
+这行代码可能会被分解为：</p>
+<p>​ • x（一个标识符的 token）</p>
+<p>​ • =（一个赋值操作符的 token）</p>
+<p>​ • 10（一个整数值的 token）</p>
+<p>在这个过程中，x、= 和 10 分别是
+<strong>tokens</strong>，而它们各自对应的 <strong>lexemes</strong>
+是标识符、赋值符号和常数值。</p>
+<p>总结：</p>
+<p>​ • <strong>Lexemes</strong> 是语言的最小语义单位。</p>
+<p>​ • <strong>Tokens</strong> 是从文本中提取出的 lexeme
+的实际实例，它们在语法分析和编译过程中起到了区分不同语法元素的作用。</p></li>
+<li><p>Q：给我一些例子，让我很快入手正则表达式。</p>
+<p>A：好的，下面是一些常见正则表达式及其解释：</p>
+<p><strong>基本匹配</strong></p>
+<p>​ • <strong>字符匹配</strong>：</p>
+<p>​ • a 匹配字母 a</p>
+<p>​ • \d 匹配一个数字（0-9）</p>
+<p>​ • \w
+匹配一个字母、数字或下划线（字母、数字、下划线：[a-zA-Z0-9_]）</p>
+<p>​ • \s 匹配一个空白字符（空格、制表符、换行等）</p>
+<p>​ • <strong>匹配任何字符</strong>：</p>
+<p>​ • . 匹配任何单个字符（除了换行符）</p>
+<p><strong>量词</strong></p>
+<p>​ • <strong>次数限定</strong>：</p>
+<p>​ • a* 匹配零次或多次字母 a</p>
+<p>​ • a+ 匹配一次或多次字母 a</p>
+<p>​ • a? 匹配零次或一次字母 a</p>
+<p>​ • a{n} 匹配恰好 n 次字母 a</p>
+<p>​ • a{n,} 匹配至少 n 次字母 a</p>
+<p>​ • a{n,m} 匹配 n 到 m 次字母 a</p>
+<p><strong>字符集</strong></p>
+<p>​ • <strong>字符类</strong>：</p>
+<p>​ • [abc] 匹配 a、b 或 c</p>
+<p>​ • [^abc] 匹配除 a、b、c 之外的任意字符</p>
+<p>​ • [0-9] 匹配任意数字</p>
+<p>​ • [a-z] 匹配任意小写字母</p>
+<p>​ • [A-Z] 匹配任意大写字母</p>
+<p>​ • [a-zA-Z0-9] 匹配任意字母或数字</p>
+<p><strong>边界匹配</strong></p>
+<p>​ • <strong>行/词边界</strong>：</p>
+<p>​ • ^ 匹配字符串开头</p>
+<p>​ • $ 匹配字符串结尾</p>
+<p>​ • \b 匹配单词边界</p>
+<p>​ • \B 匹配非单词边界</p>
+<p><strong>分组和选择</strong></p>
+<p>​ • <strong>分组</strong>：</p>
+<p>​ • (abc) 匹配字符串 abc，并作为一个整体分组</p>
+<p>​ • (a|b) 匹配 a 或 b（分支结构）</p>
+<p><strong>反向引用</strong></p>
+<p>​ • <strong>引用分组</strong>：</p>
+<p>​ • (\d)\1 匹配两个相同的数字（第一个分组 \d 匹配一个数字，\1
+引用该数字）</p>
+<p><strong>例子</strong></p>
+<p>​ 1. <strong>匹配电话号码（假设格式为 123-456-7890）</strong>：</p>
+<p>​ • \d{3}-\d{3}-\d{4}</p>
+<p>​ 2. <strong>匹配邮箱地址</strong>：</p>
+<p>​ • <a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>+@[\w-]+\.[a-z]{2,3}$（简单版，允许字母、数字和
+-）</p>
+<p>​ 3. <strong>匹配日期（格式：YYYY-MM-DD）</strong>：</p>
+<p>​ • ^\d{4}-\d{2}-\d{2}$</p>
+<p>​ 4. <strong>匹配URL</strong>：</p>
+<p>​ • https?://[\w-]+(\.[\w-]+)+(:\d+)?(/\S*)?</p>
+<p>​ 5. <strong>匹配数字（整数或小数）</strong>：</p>
+<p>​ • ^-?\d+(\.\d+)?$</p>
+<p>这些是常见的正则表达式及其应用，能够处理很多常见的字符串匹配和操作需求。</p></li>
+</ol>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>\w-<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/编译原理/" class="tag">#编译原理</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2025/03/01/CF2070/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">CF2070</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2025/02/16/nowcoder-winder/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">nowcoder_winder</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>

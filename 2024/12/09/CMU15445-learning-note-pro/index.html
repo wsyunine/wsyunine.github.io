@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head prefix="og: https://ogp.me/ns#">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  
+  
+  <title>CMU15445项目笔记 - M-071的甲板</title>
+  
+    <link rel="shortcut icon" href="/images/favicon.png">
+  
+  
+    <link rel="manifest" href="/images/manifest.json">
+  
+
+  
+  
+  
+  <meta property="og:title" content="CMU15445项目笔记 - M-071的甲板" />
+  
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:url" content="https://wsyunine.github.io/2024/12/09/CMU15445-learning-note-pro/index.html" />
+  
+  <meta property="og:image" content="/images/CMU15445.webp" />
+  
+  <meta property="og:article:published_time" content="2024-12-09T04:00:00.000Z" />
+  
+  <meta property="og:article:author" content="wsy_jim" />
+  
+  
+
+  
+<link rel="stylesheet" href="/css/var.css">
+
+  
+<link rel="stylesheet" href="/css/main.css">
+
+  
+<link rel="stylesheet" href="/css/typography.css">
+
+  
+<link rel="stylesheet" href="/css/code-highlighting.css">
+
+  
+<link rel="stylesheet" href="/css/components.css">
+
+  
+<link rel="stylesheet" href="/css/nav.css">
+
+  
+<link rel="stylesheet" href="/css/paginator.css">
+
+  
+<link rel="stylesheet" href="/css/footer.css">
+
+  
+<link rel="stylesheet" href="/css/post-list.css">
+
+  
+  
+<link rel="stylesheet" href="/css/rainbow-banner.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/toc.css">
+
+  
+  
+  
+<link rel="stylesheet" href="/css/giscus.css">
+
+  
+  
+  
+  
+<link rel="stylesheet" href="/css/post.css">
+
+  
+  
+  
+  
+  
+
+  
+<link rel="stylesheet" href="/css/glass.css">
+
+  
+<link rel="stylesheet" href="/css/nav-glass.css">
+
+  
+<link rel="stylesheet" href="/css/footer-glass.css">
+
+  
+<link rel="stylesheet" href="/css/spotlight.css">
+
+  
+  
+<link rel="stylesheet" href="/css/layout-wide.css">
+
+  
+  
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body
+        data-color-scheme="auto"
+        data-uppercase-categories="true"
+        
+        data-rainbow-banner="true"
+        data-rainbow-banner-shown="auto"
+        data-rainbow-banner-month="6"
+        data-rainbow-banner-colors="#e50000,#ff8d00,#ffee00,#008121,#004cff,#760188"
+        
+        data-config-root="/"
+        
+        data-toc="true"
+        data-toc-max-depth="3"
+        
+        
+        data-search-path="search.json"
+        
+    >
+        
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb ambient-orb-1"></div>
+            <div class="ambient-orb ambient-orb-2"></div>
+            <div class="ambient-orb ambient-orb-3"></div>
+        </div>
+        
+
+        
+<nav id="theme-nav" aria-label="主导航">
+    <div class="nav-inner">
+        <a class="nav-brand" href="/">
+            
+                <img class="nav-brand-logo" src="/images/favicon.png" alt="">
+            
+            <span>M-071的甲板</span>
+        </a>
+
+        <div class="nav-links">
+            <span class="nav-active-pill" aria-hidden="true"></span>
+            
+                <a class="nav-link" href="/">文章</a>
+            
+                <a class="nav-link" href="/archives">归档</a>
+            
+                <a class="nav-link" href="/travel">游历</a>
+            
+                <a class="nav-link" href="/about">关于</a>
+            
+            
+                <div class="nav-more-wrap">
+                    <button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span>更多</span>
+                        <svg class="ui-icon ui-icon-chevron-down" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-more-dropdown" role="menu">
+                        
+                            <a class="nav-more-item" role="menuitem" href="/tags">标签</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/categories">分类</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/guestbook">留言板</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/links">友链</a>
+                        
+                            <a class="nav-more-item" role="menuitem" href="/todo-list">Todo</a>
+                        
+                    </div>
+                </div>
+            
+        </div>
+
+        <div class="nav-actions">
+            
+                <button type="button" id="nav-search-btn" class="nav-icon-btn" aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+                    <svg class="ui-icon ui-icon-search" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+            
+            
+                <button type="button" id="nav-theme-btn" class="nav-icon-btn" aria-label="切换深浅色主题" title="切换深浅色主题">
+                    <span class="nav-theme-icon nav-theme-icon-light"><svg class="ui-icon ui-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-dark"><svg class="ui-icon ui-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    <span class="nav-theme-icon nav-theme-icon-auto"><svg class="ui-icon ui-icon-monitor" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                </button>
+            
+        </div>
+
+        <button type="button" class="nav-mobile-toggle" aria-label="展开菜单" aria-expanded="false">
+            <span class="icon-open"><svg class="ui-icon ui-icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+            <span class="icon-close"><svg class="ui-icon ui-icon-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+    </div>
+</nav>
+
+<div id="nav-mobile-overlay" class="nav-mobile-overlay" aria-hidden="true">
+    <div class="nav-mobile-links">
+        
+            <a class="nav-mobile-link" href="/">
+                <span>文章</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/archives">
+                <span>归档</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/travel">
+                <span>游历</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+            <a class="nav-mobile-link" href="/about">
+                <span>关于</span>
+                <svg class="ui-icon ui-icon-chevron-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        
+        
+            <div class="nav-mobile-more-title">更多</div>
+            <div class="nav-mobile-more-grid">
+                
+                    <a href="/tags">标签</a>
+                
+                    <a href="/categories">分类</a>
+                
+                    <a href="/guestbook">留言板</a>
+                
+                    <a href="/links">友链</a>
+                
+                    <a href="/todo-list">Todo</a>
+                
+            </div>
+        
+    </div>
+
+    <div class="nav-mobile-actions">
+        
+            <button type="button" id="nav-mobile-search-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-search" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span>搜索</span>
+            </button>
+        
+        
+            <button type="button" id="nav-mobile-theme-btn" class="nav-mobile-action-btn">
+                <svg class="ui-icon ui-icon-monitor" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span class="nav-mobile-theme-label">主题</span>
+            </button>
+        
+    </div>
+</div>
+
+
+        
+<div class="page-shell has-sidebars">
+    
+<aside class="sidebar sidebar-left" aria-label="左侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-post-info">
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-file-text" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                <span>文章信息</span>
+            </div>
+            <div class="post-info-grid">
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-book-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 字数</span>
+                    <span class="post-info-value">2209</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 阅读</span>
+                    <span class="post-info-value">约 7 分钟</span>
+                </div>
+                <div class="post-info-item">
+                    <span class="post-info-label"><svg class="ui-icon ui-icon-calendar" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 发布</span>
+                    <span class="post-info-value">2024-12-09</span>
+                </div>
+            </div>
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">分类</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip" href="/categories/%E5%85%AC%E5%BC%80%E8%AF%BE/"><svg class="ui-icon ui-icon-folder" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> 公开课</a>
+                    
+                </div>
+            
+
+            
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-sublabel">标签</div>
+                <div class="sidebar-chip-list">
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/CMU/">#CMU</a>
+                    
+                        <a class="sidebar-chip is-muted" href="/tags/Databases/">#Databases</a>
+                    
+                </div>
+            
+
+            
+        </div>
+    
+</aside>
+
+    <main class="main-column">
+        <article class="post">
+            <div class="meta">
+                
+                <div class="categories text-uppercase">
+                
+                    <a href="/categories/公开课/">公开课</a>
+                
+                </div>
+                
+
+                
+                <div class="date" id="date">
+                    <span>December</span>
+                    <span>9,</span>
+                    <span>2024</span>
+                    
+                </div>
+                
+
+                <h1 class="title">CMU15445项目笔记</h1>
+
+                
+            </div>
+
+            <div class="divider"></div>
+            <div class="post-toc-inline"></div>
+
+            <div class="content">
+                <p>学一学CMU的15445，<a target="_blank" rel="noopener" href="https://15445.courses.cs.cmu.edu/fall2024/">课程地址</a></p>
+<span id="more"></span>
+<h2 id="project-0---c-primer">Project #0 - C++ Primer</h2>
+<h3 id="c-bootcamp">C++ Bootcamp</h3>
+<p>主要针对 C++17 特性，共 <span class="math inline">19</span>
+个文件。</p>
+<ol type="1">
+<li><p>references.cpp</p>
+<p>有关引用（别名），函数传引用</p></li>
+<li><p>move_semantics.cpp</p>
+<p>有关移动语义和右值引用</p>
+<ul>
+<li><p>lvalue（左值）：refer to 内存中某个有权限访问的区域的对象</p>
+<p>rvalue（右值）：非左值的值，数据位于的区域没有权限访问（字面常量）或者没有必要访问（匿名对象），包括<strong>将亡值</strong>和<strong>纯右值</strong></p>
+<p>赋值语句中等号左边的必须是左值，右边的随便</p></li>
+<li><p>左值引用（&amp;）和右值引用（&amp;&amp;）都必须立即初始化，右值引用可以<strong>通过移动的方式在浅拷贝的情况下保证拷贝的安全性</strong>，在设计和实现类时，对于需要动态申请大量资源的类，应该设计右值引用的拷贝构造函数和赋值函数，以提高应用程序的效率，具体
+3. 中有讲</p></li>
+<li><p>std::move()
+方法可以将左值转换为右值，即将亡值，方便使用移动语义，需要
+<code>&lt;utility&gt;</code> 头文件</p></li>
+</ul></li>
+<li><p>move_constructors.cpp</p>
+<p>有关应用移动语义的拷贝构造函数和赋值重载函数</p>
+<p>在类定义中删除左值引用的拷贝构造函数和赋值重载函数，意味着实例化后就不再允许被复制，防止双重删除或者内存泄露</p>
+<p>References：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/677643121">C++11右值引用|移动语义|完美转发|巨巨巨详细</a></li>
+<li><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/620583555">C++|左值、右值、将亡值|谈谈我对它们的深入理解</a></li>
+</ul></li>
+<li><p>templated_functions.cpp</p>
+<p>有关模板函数</p>
+<p>注意模板参数不一定要是 <code>class</code> 或者
+<code>typename</code>，也可以是别的，但没必要</p></li>
+<li><p>templated_classes.cpp</p>
+<p>有关模板类</p></li>
+<li><p>wrapper_class.cpp</p>
+<p>有关包装类</p>
+<ul>
+<li>RAII（Resource Acquisition is
+Initialization）：一个实例化管理一个资源，防止双重删除或内存泄露</li>
+<li>使用移动语义</li>
+</ul></li>
+<li><p>iterator.cpp</p>
+<p>有关迭代器，实现了一个双向链表（DLL）及其迭代器</p></li>
+<li><p>namespaces.cpp</p>
+<p>有关命名空间</p></li>
+<li><p>vectors.cpp</p>
+<p>有关动态数组</p>
+<p><code>std::remove_if()</code> 不能删除元素，只能将元素移到末尾，配合
+<code>erase()</code> 函数才能删掉</p>
+<p><code>emplace_back()</code> 比 <code>push_back()</code> 稍快</p></li>
+<li><p>sets.cpp</p>
+<p>有关集合</p>
+<p><code>count()</code> 函数</p></li>
+<li><p>unordered_maps.cpp</p>
+<p>有关映射</p>
+<p><code>count()</code> 函数</p></li>
+<li><p>auto.cpp</p>
+<p>有关 <code>auto</code> 类型使用</p></li>
+<li><p>unique_ptr.cpp</p>
+<p>有关智能指针类型 <code>unique_ptr</code> 使用</p>
+<ul>
+<li><p>需要 <code>&lt;memory&gt;</code> 头文件</p></li>
+<li><p><code>unique_ptr</code> 保留对象的唯一所有权，没有两个
+<code>unique_ptr</code> 指针指向同一个对象</p></li>
+<li><p>初始化</p>
+<p><figure class="highlight c++"><table><tr><td class="code"><pre><span class="line"><span class="comment">//利用make_unique&lt;&gt;()方法初始化，调用的构造函数是&lt;&gt;类型的构造函数</span></span><br><span class="line">std::unique_ptr&lt;Point&gt; u = std::<span class="built_in">make_unique</span>&lt;Point&gt;();</span><br></pre></td></tr></table></figure></p></li>
+<li><p>可以通过移动语义转移所有权</p></li>
+</ul></li>
+<li><p>shared_ptr.cpp</p>
+<p>有关智能指针类型 <code>shared_ptr</code> 使用</p>
+<ul>
+<li><p>需要 <code>&lt;memory&gt;</code> 头文件</p></li>
+<li><p>可以有多个 <code>shared_ptr</code> 指针指向同一个对象</p></li>
+<li><p>初始化</p>
+<p><figure class="highlight c++"><table><tr><td class="code"><pre><span class="line"><span class="comment">//利用make_shared&lt;&gt;()方法初始化，调用的构造函数是&lt;&gt;类型的构造函数</span></span><br><span class="line">std::shared_ptr&lt;Point&gt; u = std::<span class="built_in">make_shared</span>&lt;Point&gt;();</span><br></pre></td></tr></table></figure></p></li>
+<li><p>通过 <code>use_count()</code>
+方法可以得到有多少个指针指向同个对象</p></li>
+<li><p>可以通过移动语义转移所有权</p></li>
+</ul></li>
+<li><p>mutex.cpp</p>
+<p>有关互斥锁</p>
+<ul>
+<li>同步原语（Synchronization
+Primitives）是用于支持此多线程环境下线程同步的工具和机制。这些源于主要用于管理线程之间对共享资源的访问，防止数据竞争和保证线程安全</li>
+<li><code>std::mutex</code>
+提供独占锁，确保同一时间只有一个线程可以获得互斥量，不可复制，不可移动</li>
+<li>互斥量状态：
+<ul>
+<li>解锁状态意味着共享资源可用</li>
+<li>加锁状态意味着共享资源不可用</li>
+</ul></li>
+<li>需要 <code>&lt;mutex&gt;</code> 和 <code>&lt;thread&gt;</code>
+头文件</li>
+<li><code>lock()</code> 锁住互斥量，<code>unlock()</code>
+解锁互斥量，<code>try_lock()</code> 尝试锁住互斥量</li>
+<li>被阻塞</li>
+</ul>
+<p>References：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://blog.csdn.net/qq_74811378/article/details/144144933">C++多线程——互斥量mutex</a></li>
+</ul></li>
+<li><p>scoped_lock.cpp</p>
+<p>有关多个互斥量的管理</p>
+<ul>
+<li><p>需要 <code>&lt;mutex&gt;</code> 和 <code>&lt;thread&gt;</code>
+头文件</p></li>
+<li><p>当创建一个 <code>std::scoped_lock</code>
+对象时，它尝试取得其所给互斥量的所有权。当控制权离开创建
+<code>scoped_lock</code> 对象的作用域时，<code>scoped_lock</code>
+会被析构，互斥量随之被释放。如果给定了多个互斥量，将使用避免死锁的算法，类似于
+<code>std::lock</code></p></li>
+<li><p>是一个 RAII 风格的类</p></li>
+<li><p><code>scoped_lock</code> 类不可复制，不可移动</p></li>
+</ul>
+<p>References：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://blog.csdn.net/qq_21438461/article/details/135670987">【C++
+17 新特性 互斥锁】std::scoped_lock 的使用，管理多个互斥量</a></li>
+</ul></li>
+<li><p>condition_variable.cpp</p>
+<p>有关条件变量</p>
+<ul>
+<li>需要 <code>&lt;condition_variable&gt;</code> 头文件</li>
+<li>功能：
+<ul>
+<li>拥有条件变量的线程获取互斥量</li>
+<li>循环检查某个条件，如果条件不满足则阻塞直到满足；如果满足则向下执行</li>
+<li>某个线程满足条件执行完之后调用 <code>notify_one</code> 或
+<code>notify_all</code> 唤醒一个或所有等待线程</li>
+</ul></li>
+<li><code>wait()</code> 第一个参数必须用 <code>unique_lock</code></li>
+<li><code>unique_lock</code> 不能复制，可以移动</li>
+</ul>
+<p>References：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/599172163">C++11条件变量condition_variable详解</a></li>
+<li><a target="_blank" rel="noopener" href="https://blog.csdn.net/u013043408/article/details/138437356">【C++】独占互斥锁（unique_lock）</a></li>
+</ul></li>
+<li><p>rwlock.cpp</p>
+<p>有关读写器锁的用法</p>
+<ul>
+<li>用 <code>std::shared_mutex</code>、<code>std::shared_lock</code> 和
+<code>std::unique_lock</code></li>
+<li>需要 <code>&lt;shared_mutex&gt;</code></li>
+<li><code>std::mutex</code> 和 <code>std::shared_mutex</code> 的区别：
+<ul>
+<li><code>std::mutex</code>
+提供独占访问，同一时间只能有一个线程持有该类型的锁</li>
+<li><code>std::shared_mutex</code>
+提供共享访问和独占访问，允许多个线程通过持有
+<code>std::shared_lock</code> 共享锁来只读访问，允许一个线程持有
+<code>std::unique_lock</code>
+独占锁来进行写操作，但是共享锁和独占锁不能同时存在，互斥</li>
+<li><code>std::shared_mutex</code> 更适用于读多写少的场景</li>
+</ul></li>
+</ul></li>
+<li><p>s24_my_ptr.cpp</p>
+<p>实现了一个 <code>std::unique_pointer&lt;T&gt;</code> 类</p>
+<ul>
+<li>使用原始指针类型，很可能会出现内存泄露，二次释放，释放后访问的问题</li>
+<li>RAII 的好处</li>
+<li><code>smart_generator&lt;int&gt;()</code> 和
+<code>dumb_generator&lt;int&gt;()</code> 的区别</li>
+</ul></li>
+</ol>
+<h3 id="hyperloglog-算法">HyperLogLog 算法</h3>
+<p>HyperLogLog 算法是一种用于估计大规模数据集基数的随机化算法</p>
+<p>基数（cardinality）：集合中不同元素的个数</p>
+<p>时间复杂度：</p>
+<ul>
+<li><span class="math inline"><em>O</em>(1)</span> 插入</li>
+<li><span class="math inline"><em>O</em>(1)</span> 查询</li>
+<li><span class="math inline"><em>O</em>(1)</span> 合并两个计数器</li>
+</ul>
+<p>基本原理：</p>
+<p>基于抛硬币的原理，由连续抛硬币出现正面的概率来估算一共抛硬币的次数</p>
+<p>相似的，我们可以将主键进行哈希，得到一个 01
+串，通过统计从第零位开始连续的 <span class="math inline">0</span>
+的个数的最大值来估算基数</p>
+<p>为了减小偶然性，可以设置 <span class="math inline"><em>m</em></span>
+个寄存器，分别统计连续 <span class="math inline">0</span>
+的个数的最大值，取01串的前 <span class="math inline"><em>k</em></span>
+高位作为寄存器编号，分别在各自寄存器内更新，最后综合起来计算答案即可</p>
+<p>Presto
+的实现其实就是为了减小寄存器（dense_bucket_）的大小，将超出寄存器表示范围的部分存到另一个
+unordered_map（overflow_bucket_）中，因为有时某些寄存器根本没有用到，无用空间过多</p>
+<p>代码并不难写，主要是弄懂怎么调试……使用 <code>bustub</code>
+已经配置好的 <code>google test</code> 调试各个函数就好</p>
+<p><img src="https://p.ipic.vip/9v9etd.png" alt="image-20250110153509098" style="zoom:70%;"></p>
+<p>上图是我瞎写了一通以后拿的分数，看了看 results
+发现答案没问题，但是存在内存泄露，因为我寄存器是用动态分配空间的数组实现的，这就需要在类析构的时候
+<code>free()</code> 掉，写了一个析构函数就过了，如果使用 STL​ 中的
+<code>vector</code> 就不会出现内存泄露，因为 C++ 的 STL 都遵循 RAII
+的原则</p>
+<p><img src="https://p.ipic.vip/asq6ia.png" alt="image-20250110162252511" style="zoom:70%;"></p>
+<p>还有一个比较蛋疼的地方就是格式问题，格式不对就给判成 <span class="math inline">0</span> 分，需要注意一下</p>
+<hr>
+<h2 id="project-1---buffer-pool-manager">Project #1 - Buffer Pool
+Manager</h2>
+<h3 id="task-1---lru-k-replacement-policy">Task #1 - LRU-K Replacement
+Policy</h3>
+<p>要求实现一个 LRU-K 替换算法，具体实现就是整了一个容器叫 LRU-K
+Replacer，然后对其中的 frames 进行计算和操作</p>
+<p>画了个小图来表示它们之间的关系：</p>
+<p><img src="https://p.ipic.vip/zgq5oo.png" alt="image-20250227025320519" style="zoom:50%;"></p>
+<p>编写过程中用到了移动语义以及引用来保证 LRUKNode 的实例是 unique
+的，防止内存泄露</p>
+<h3 id="task-2---disk-scheduler">Task #2 - Disk Scheduler</h3>
+<p>阅读要求的时候发现有两个个不懂的标准类 <code>std::promise</code> 和
+<code>std::future</code> 向 claude-3.5 提问后获得了简单易懂的答案：</p>
+<blockquote>
+<p>std::promise 是“我承诺之后会给你一个东西”</p>
+<p>std::future 是“我可以在未来获取这个东西”</p>
+<p>让我用一个现实生活的例子来解释：</p>
+<p>想象你去快餐店点餐：</p>
+<p>​ 你点餐时会得到一个取餐号（这就像 future）</p>
+<p>​ 厨师准备你的餐（这就像工作线程在计算）</p>
+<p>​ 厨师完成后把餐放到出餐口（这就像 promise.set_value()）</p>
+<p>​ 你拿着取餐号等待，直到叫到你的号（这就像 future.get()）</p>
+<p><code>std::promise</code> 和 <code>std::future</code>
+的主要用途是在不同线程间安全地传递数据。一个线程通过 promise
+设置值，另一个线程通过 future
+获取值。这种机制确保了线程间数据传递的安全性和同步性。</p>
+</blockquote>
+<p>在这个 task 里功能是让 DiskScheduler
+知道当前请求是否完成，如果完成了future 就能收到一个值</p>
+<p>这个 task 还是比较简单的，除了我不清楚 DiskScheduler 类还有两个函数
+<code>IncreaseDiskSpace</code> 和 <code>DeallocatePage</code>
+是干什么用的</p>
+<h3 id="task-3--">Task #3 -</h3>
+
+            </div>
+
+            
+            <div class="about">
+                <h1>关于本文</h1>
+                <div class="details">
+                    <p>由 wsy_jim 撰写, 采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc/4.0">CC BY-NC 4.0</a> 许可协议.</p>
+                </div>
+                
+                <p class="tags">
+                    
+                    <i class="icon"></i>
+                    <a href="/tags/CMU/" class="tag">#CMU</a><a href="/tags/Databases/" class="tag">#Databases</a>
+                </p>
+                
+            </div>
+            
+
+            <div class="container post-prev-next">
+                
+                <a href="/2024/12/09/CMU15445-learning-note-hwk/" class="next">
+                    <div>
+                        <div class="text">
+                            <p class="label">下一篇</p>
+                            <h3 class="title">CMU15445作业</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                
+                <a href="/2024/12/09/CMU15445-learning-note/" class="prev">
+                    <div>
+                        <div class="text">
+                            <p class="label">上一篇</p>
+                            <h3 class="title">CMU15445听课笔记</h3>
+                        </div>
+                    </div>
+                </a>
+                
+            </div>
+
+            
+                
+                
+                <script src="https://giscus.app/client.js" data-repo="wsyunine/blog_comments" data-repo-id="R_kgDON37drA" data-category="Announcements" data-category-id="DIC_kwDON37drM4Cm5_n" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+                
+            
+        </article>
+    </main>
+    
+<aside class="sidebar sidebar-right" aria-label="右侧栏">
+    
+        <div class="glass-card sidebar-card sidebar-progress-card">
+            <div class="progress-ring-wrap">
+                <svg class="progress-ring" width="48" height="48" viewBox="0 0 48 48">
+                    <circle class="progress-ring-bg" cx="24" cy="24" r="20" stroke-width="3.5" fill="none"/>
+                    <circle class="progress-ring-fill" id="reading-progress-circle" cx="24" cy="24" r="20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="progress-ring-meta">
+                    <span class="progress-ring-label">阅读进度</span>
+                    <strong id="reading-progress-text">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card sidebar-card sidebar-toc-card" id="sidebar-toc-card" hidden>
+            <div class="sidebar-card-title">
+                <svg class="ui-icon ui-icon-layers" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                <span>目录</span>
+            </div>
+            <nav id="sidebar-toc-list" class="sidebar-toc-list" aria-label="文章目录"></nav>
+        </div>
+    
+</aside>
+
+</div>
+
+
+
+        
+            
+<footer class="site-footer">
+    <div class="inner">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-brand-title" href="/">
+                    
+                        <img class="footer-brand-logo" src="/images/favicon.png" alt="">
+                    
+                    <span>M-071的甲板</span>
+                </a>
+                
+                    <p class="footer-bio">玄之又玄，众妙之门。</p>
+                
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">浏览</h2>
+                <div class="footer-col-list">
+                    
+                        <a href="/" class="footer-link-item">文章</a>
+                    
+                        <a href="/archives" class="footer-link-item">归档</a>
+                    
+                        <a href="/travel" class="footer-link-item">游历</a>
+                    
+                        <a href="/tags" class="footer-link-item">标签</a>
+                    
+                        <a href="/categories" class="footer-link-item">分类</a>
+                    
+                        <a href="/guestbook" class="footer-link-item">留言板</a>
+                    
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-col-title">联系</h2>
+                <div class="footer-col-list is-single">
+                    
+                        <a href="https://github.com/wsyunine" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-github" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                    
+                        <a href="https://discord.gg/wsy_jim" class="footer-link-item" target="_blank" rel="noopener">
+                            <svg class="ui-icon ui-icon-discord" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.93 5.34a16.89 16.89 0 0 0-4.16-1.29c-.18.32-.39.75-.53 1.09a15.56 15.56 0 0 0-4.48 0c-.14-.34-.35-.77-.53-1.09a16.89 16.89 0 0 0-4.16 1.29C2.44 9.25 1.72 13.06 2.08 16.81a17.07 17.07 0 0 0 5.1 2.57c.41-.56.78-1.16 1.09-1.79-.6-.22-1.17-.5-1.71-.82.14-.1.28-.21.41-.32a12.1 12.1 0 0 0 10.06 0c.13.11.27.22.41.32-.54.32-1.11.6-1.71.82.31.63.68 1.23 1.09 1.79a17.07 17.07 0 0 0 5.1-2.57c.42-4.35-.72-8.12-2.99-11.47ZM8.68 14.5c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Zm6.64 0c-.99 0-1.8-.91-1.8-2.03s.79-2.03 1.8-2.03c1.01 0 1.82.91 1.8 2.03 0 1.12-.79 2.03-1.8 2.03Z"/></svg>
+                            <span>Discord</span>
+                        </a>
+                    
+                        <a href="mailto:3340307001@qq.com" class="footer-link-item">
+                            <svg class="ui-icon ui-icon-mail" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>Email</span>
+                        </a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; 2026 wsy_jim &middot; 由 <a href="http://hexo.io/" target="_blank" rel="noopener">Hexo</a> 驱动
+            </div>
+
+            
+                <div class="color-scheme-toggle" role="radiogroup" aria-label="外观模式" id="theme-color-scheme-toggle">
+                    <span class="segment-thumb" aria-hidden="true"></span>
+                    <label title="浅色模式">
+                        <input type="radio" name="color-scheme" value="light" aria-label="浅色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+                    </label>
+                    <label title="跟随系统">
+                        <input type="radio" name="color-scheme" value="auto" aria-label="自动">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-monitor" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+                    </label>
+                    <label title="深色模式">
+                        <input type="radio" name="color-scheme" value="dark" aria-label="深色">
+                        <span class="segment-icon"><svg class="ui-icon ui-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+                    </label>
+                </div>
+            
+        </div>
+    </div>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="回到顶部" title="回到顶部">
+    <svg class="ui-icon ui-icon-arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+</button>
+
+        
+
+        
+            <div id="spotlight-overlay" class="spotlight-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="spotlight-panel">
+        <div class="spotlight-input-row">
+            <svg class="ui-icon ui-icon-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="spotlight-input" placeholder="搜索文章标题、分类、标签或正文…" autocomplete="off" spellcheck="false">
+            <button type="button" class="spotlight-esc-btn" aria-label="关闭搜索">ESC</button>
+        </div>
+        <div id="spotlight-results" class="spotlight-results">
+            <div class="spotlight-empty">输入关键词搜索文章标题、分类、标签或正文…</div>
+        </div>
+        <div class="spotlight-footer">
+            <div class="spotlight-hints">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>↵</kbd> 跳转</span>
+                <span><kbd>ESC</kbd> 关闭</span>
+            </div>
+            <span id="spotlight-count"></span>
+        </div>
+    </div>
+</div>
+
+        
+
+        
+<script src="/js/theme-core.js"></script>
+
+        
+        
+<script src="/js/vendor/lenis.min.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof Lenis !== 'function') return;
+                const lenis = new Lenis({
+                    smooth: true,
+                    lerp: 0.1,
+                    wheelMultiplier: 1,
+                    touchMultiplier: 2,
+                    infinite: false
+                });
+                window.__blogLenis = lenis;
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+            });
+        </script>
+        
+
+        
+<script src="/js/main.js"></script>
+
+        
+<script src="/js/nav.js"></script>
+
+
+        
+        
+<script src="/js/search-core.js"></script>
+
+        
+<script src="/js/spotlight.js"></script>
+
+        
+        
+
+        
+        
+<script src="/js/toc-core.js"></script>
+
+        
+<script src="/js/sidebar.js"></script>
+
+        
+
+        
+        
+
+        
+        
+<script src="/js/vendor/scrollreveal.min.js"></script>
+
+        <script>
+            window.addEventListener('load', () => {
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduced || typeof ScrollReveal !== 'function') return;
+                ScrollReveal({ delay: 120, reset: false, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+                ScrollReveal().reveal('.post-list-item, .card, .content p img, .content .block-large img', { distance: '36px', origin: 'bottom', duration: 650, interval: 40 });
+            });
+        </script>
+        
+    </body>
+</html>
